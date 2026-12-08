@@ -1,0 +1,182 @@
+{% extends 'website/base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate 'Member Messages' %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="member-chat-page">
+    <div class="member-chat-shell">
+        <aside class="member-chat-sidebar" aria-label="{% translate 'Member conversations' %}">
+            <div class="member-chat-sidebar-heading">
+                <span>{% translate 'Approved members' %}</span>
+                <h1>{% translate 'Messages' %}</h1>
+            </div>
+
+            <div class="member-chat-search">
+                <label class="sr-only" for="member-chat-search-input">{% translate 'Search messages' %}</label>
+                <input id="member-chat-search-input" type="search" placeholder="{% translate 'Search messages' %}" autocomplete="off">
+                <div id="member-chat-search-results" class="member-chat-search-results" hidden></div>
+            </div>
+
+            <div class="member-chat-directory">
+                {% for member in approved_members %}
+                    <a class="member-chat-directory-item{% if active_target.pk == member.pk %} is-active{% endif %}" href="{% url 'member_chat_thread' user_id=member.pk %}">
+                        {% if member.member_profile.photo %}
+                            <img src="{{ member.member_profile.photo.url }}" alt="{{ member.get_full_name|default:member.email }}">
+                        {% else %}
+                            <span class="member-chat-avatar" aria-hidden="true">{{ member.first_name|first|default:member.email|first|upper }}</span>
+                        {% endif %}
+                        <span class="member-chat-directory-copy">
+                            <strong>{{ member.get_full_name|default:member.email }}</strong>
+                            <small>{% if member.is_staff %}{% translate 'Administrator / Staff' %}{% else %}{{ member.member_profile.member_id|default:'Member' }}{% endif %}</small>
+                        </span>
+                    </a>
+                {% empty %}
+                    <p class="member-chat-empty">{% translate 'No approved members are available yet.' %}</p>
+                {% endfor %}
+            </div>
+
+            {% if conversation_rows %}
+                <div class="member-chat-recent">
+                    <span>{% translate 'Recent conversations' %}</span>
+                    {% for row in conversation_rows %}
+                        <a class="member-chat-recent-item{% if active_target.pk == row.target.pk %} is-active{% endif %}" href="{% url 'member_chat_thread' user_id=row.target.pk %}">
+                            <span class="member-chat-recent-copy">
+                                <strong>{{ row.target.get_full_name|default:row.target.email }}</strong>
+                                {% if row.last_message %}<small>{{ row.last_message.body|truncatechars:36 }}</small>{% endif %}
+                            </span>
+                            {% if row.unread_count %}<span class="member-chat-unread">{{ row.unread_count }}</span>{% endif %}
+                        </a>
+                    {% endfor %}
+                </div>
+            {% endif %}
+        </aside>
+
+        <main class="member-chat-panel">
+            {% if active_target %}
+                <header class="member-chat-header">
+                    {% if active_target.member_profile.photo %}
+                        <img src="{{ active_target.member_profile.photo.url }}" alt="{{ active_target.get_full_name|default:active_target.email }}">
+                    {% else %}
+                        <span class="member-chat-avatar" aria-hidden="true">{{ active_target.first_name|first|default:active_target.email|first|upper }}</span>
+                    {% endif %}
+                    <div>
+                        <h2>{{ active_target.get_full_name|default:active_target.email }}</h2>
+                        <span class="member-chat-presence" data-presence>{% if active_target.is_staff %}{% translate 'Administrator / Staff' %}{% else %}{{ active_target.member_profile.member_id|default:'' }}{% endif %}</span>
+                    </div>
+                    <div class="member-chat-call-actions">
+                        <button type="button" id="member-chat-notifications" aria-label="{% translate 'Enable message notifications' %}" title="{% translate 'Enable message notifications' %}" data-enable-label="{% translate 'Enable message notifications' %}" data-enabled-label="{% translate 'Disable message notifications' %}" data-unavailable-message="{% translate 'Browser notifications are not supported.' %}" data-denied-message="{% translate 'Notifications are blocked. Allow them in your browser settings.' %}" data-enabled-message="{% translate 'Message notifications are enabled.' %}" data-disabled-message="{% translate 'Message notifications are disabled.' %}">&#128276;</button>
+                        <button type="button" data-call-type="voice" aria-label="{% translate 'Start voice call' %}" title="{% translate 'Voice call' %}">&#9742;</button>
+                        <button type="button" data-call-type="video" aria-label="{% translate 'Start video call' %}" title="{% translate 'Video call' %}">&#9654;</button>
+                    </div>
+                </header>
+                <div id="member-chat-notification-status" class="member-chat-notification-status" role="status" aria-live="polite" hidden></div>
+
+                <div id="member-chat-call-overlay" class="member-chat-call-overlay" hidden>
+                    <div class="member-chat-call-top">
+                        {% if active_target.member_profile.photo %}
+                            <img class="member-chat-call-avatar" src="{{ active_target.member_profile.photo.url }}" alt="{{ active_target.get_full_name|default:active_target.email }}">
+                        {% else %}
+                            <span class="member-chat-call-avatar" aria-hidden="true">{{ active_target.first_name|first|default:active_target.email|first|upper }}</span>
+                        {% endif %}
+                        <div class="member-chat-call-identity">
+                            <strong id="member-chat-call-name">{{ active_target.get_full_name|default:active_target.email }}</strong>
+                            <span id="member-chat-call-status">{% translate 'Calling...' %}</span>
+                        </div>
+                    </div>
+                    <video id="member-chat-remote-video" autoplay playsinline></video>
+                    <audio id="member-chat-remote-audio" autoplay></audio>
+                    <video id="member-chat-local-video" autoplay muted playsinline></video>
+                    <div class="member-chat-call-controls">
+                        <button type="button" id="member-chat-mute" aria-label="{% translate 'Mute microphone' %}" title="{% translate 'Mute microphone' %}">&#9834;</button>
+                        <button type="button" id="member-chat-camera" aria-label="{% translate 'Turn camera off' %}" title="{% translate 'Camera' %}">&#9654;</button>
+                        <button type="button" id="member-chat-hangup" class="is-danger" aria-label="{% translate 'End call' %}" title="{% translate 'End call' %}">&#9724;</button>
+                    </div>
+                </div>
+
+                <div id="member-chat-incoming-call" class="member-chat-incoming-call" hidden>
+                    <div class="member-chat-incoming-person">
+                        {% if active_target.member_profile.photo %}
+                            <img class="member-chat-incoming-avatar" src="{{ active_target.member_profile.photo.url }}" alt="">
+                        {% else %}
+                            <span class="member-chat-incoming-avatar" aria-hidden="true">{{ active_target.first_name|first|default:active_target.email|first|upper }}</span>
+                        {% endif %}
+                        <div>
+                            <strong id="member-chat-incoming-name"></strong>
+                            <span id="member-chat-incoming-type"></span>
+                        </div>
+                    </div>
+                    <div class="member-chat-incoming-actions">
+                        <button type="button" id="member-chat-answer-call" class="is-answer">{% translate 'Answer' %}</button>
+                        <button type="button" id="member-chat-decline-call" class="is-decline">{% translate 'Decline' %}</button>
+                    </div>
+                </div>
+
+                <div class="member-chat-messages" id="member-chat-messages" data-updates-url="{% url 'member_chat_updates' user_id=active_target.pk %}" data-notification-title="{{ active_target.get_full_name|default:active_target.email }}" data-notification-fallback="{% translate 'New message' %}" aria-live="polite">
+                    {% for message in chat_messages %}
+                        <article class="member-chat-message{% if message.sender_id == user.pk %} is-mine{% endif %}" data-message-id="{{ message.pk }}">
+                            {% if message.reply_to and not message.deleted_at %}
+                                <div class="member-chat-reply-preview">
+                                    <strong>{{ message.reply_to.sender.get_full_name|default:message.reply_to.sender.email }}</strong>
+                                    <span>{{ message.reply_to.body|truncatechars:80 }}</span>
+                                </div>
+                            {% endif %}
+                            {% if message.deleted_at %}
+                                <p class="member-chat-deleted">{% translate 'This message was deleted.' %}</p>
+                            {% else %}
+                                {% if message.body %}<p>{{ message.body }}{% if message.edited_at %}<small class="member-chat-edited"> {% translate 'Edited' %}</small>{% endif %}</p>{% endif %}
+                            {% endif %}
+                            {% if message.attachment and not message.deleted_at %}
+                                <a class="member-chat-attachment" href="{{ message.attachment.url }}" target="_blank" rel="noopener">{{ message.attachment.name|slice:'16:' }}</a>
+                            {% endif %}
+                            {% if message.voice_message %}
+                                <audio class="member-chat-voice" controls preload="metadata" src="{{ message.voice_message.url }}"></audio>
+                            {% endif %}
+                            {% if not message.deleted_at %}
+                                <div class="member-chat-actions">
+                                    <button type="button" data-reply-id="{{ message.pk }}" data-reply-body="{{ message.body|escape }}">{% translate 'Reply' %}</button>
+                                    <button type="button" data-reaction-id="{{ message.pk }}" data-emoji="❤️">❤️</button>
+                                    {% if message.sender_id == user.pk %}
+                                        <button type="button" data-edit-id="{{ message.pk }}" data-edit-body="{{ message.body|escape }}">{% translate 'Edit' %}</button>
+                                        <button type="button" data-delete-id="{{ message.pk }}">{% translate 'Delete' %}</button>
+                                    {% endif %}
+                                </div>
+                            {% endif %}
+                            {% if message.reactions.exists %}<div class="member-chat-reactions">{{ message.reactions.count }} ❤️</div>{% endif %}
+                            <time>{{ message.created_at|time:'H:i' }}{% if message.sender_id == user.pk and message.read_at %} · {% translate 'Seen' %}{% endif %}</time>
+                        </article>
+                    {% empty %}
+                        <p class="member-chat-welcome">{% translate 'Start the conversation.' %}</p>
+                    {% endfor %}
+                </div>
+
+                <div id="member-chat-typing" class="member-chat-typing" hidden>{% translate 'Typing...' %}</div>
+                <form class="member-chat-compose" method="post" enctype="multipart/form-data" action="{% url 'member_chat_thread' user_id=active_target.pk %}">
+                    {% csrf_token %}
+                    <label class="sr-only" for="chat-message">{% translate 'Message' %}</label>
+                    <input id="chat-reply-to" type="hidden" name="reply_to" value="">
+                    <div id="member-chat-reply-bar" class="member-chat-reply-bar" hidden>
+                        <span id="member-chat-reply-text"></span>
+                        <button type="button" id="member-chat-reply-cancel">×</button>
+                    </div>
+                    <textarea id="chat-message" name="message" maxlength="5000" rows="2" placeholder="{% translate 'Write a message...' %}"></textarea>
+                    <div class="member-chat-compose-actions">
+                        <input id="chat-voice-file" class="member-chat-voice-file" type="file" name="voice_message" accept="audio/*" hidden>
+                        <input id="chat-attachment-file" type="file" name="attachment" hidden>
+                        <button id="chat-attachment-button" class="member-chat-record" type="button">{% translate 'Attach' %}</button>
+                        <button id="chat-record-button" class="member-chat-record" type="button">{% translate 'Record' %}</button>
+                        <button type="submit">{% translate 'Send' %}</button>
+                    </div>
+                </form>
+            {% else %}
+                <div class="member-chat-placeholder">
+                    <span class="member-chat-placeholder-icon" aria-hidden="true">&#9993;</span>
+                    <h2>{% translate 'Choose a member to start chatting' %}</h2>
+                    <p>{% translate 'Select an approved member from the directory.' %}</p>
+                </div>
+            {% endif %}
+        </main>
+    </div>
+</section>
+<script src="{% static 'website/js/member-chat.js' %}?v=4" defer></script>
+{% endblock %}

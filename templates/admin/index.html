@@ -1,0 +1,57 @@
+{% extends "admin/base_site.html" %}
+{% load admin_dashboard i18n %}
+
+{% block nav-sidebar %}{% endblock %}
+
+{% block content %}
+<div id="content-main">
+    {% if user.is_superuser %}
+        {% member_registration_counts as member_counts %}
+        <section class="admin-dashboard-stats" aria-label="{% translate 'Member registration totals' %}">
+            <a class="admin-stat-card" href="{% url 'admin:auth_user_changelist' %}">
+                <span>{% translate "Total registered members" %}</span>
+                <strong>{{ member_counts.total }}</strong>
+            </a>
+            <a class="admin-stat-card is-pending" href="{% url 'admin:auth_user_changelist' %}?registration_status=pending">
+                <span>{% translate "Pending registrations" %}</span>
+                <strong>{{ member_counts.pending }}</strong>
+            </a>
+            <a class="admin-stat-card is-staff" href="{% url 'admin:website_staffmember_changelist' %}">
+                <span>{% translate "Total staff members" %}</span>
+                <strong>{{ member_counts.staff }}</strong>
+            </a>
+        </section>
+        <div class="admin-dashboard-grid">
+            <section class="admin-dashboard-card">
+                <span class="admin-dashboard-eyebrow">{% translate "MEMBER MANAGEMENT" %}</span>
+                <h2>{% translate "Registered members" %}</h2>
+                <p>{% translate "Review registrations, approve members, and manage member details." %}</p>
+                <a class="button" href="{% url 'admin:auth_user_changelist' %}">{% translate "View all members" %}</a>
+                <a class="button admin-secondary-button" href="{% url 'admin:auth_user_changelist' %}?registration_status=pending">{% translate "Review pending registrations" %}</a>
+                <p class="admin-dashboard-help">{% translate "To review: open pending registrations, select the members, choose Approve selected pending registrations or Reject selected pending registrations, then click Go." %}</p>
+            </section>
+            <section class="admin-dashboard-card">
+                <span class="admin-dashboard-eyebrow">{% translate "MEMBER COMMUNICATION" %}</span>
+                <h2>{% translate "Messages" %}</h2>
+                <p>{% translate "Chat directly with approved members and other staff accounts." %}</p>
+                <a class="button" href="{% url 'member_chat' %}">{% translate "Open Messages" %}</a>
+            </section>
+            <section class="admin-dashboard-card">
+                <span class="admin-dashboard-eyebrow">{% translate "CONTENT MANAGEMENT" %}</span>
+                <h2>{% translate "Announcements and staff" %}</h2>
+                <p>{% translate "Create announcements and add, edit, or remove staff profiles." %}</p>
+                <a class="button" href="{% url 'admin:website_announcement_changelist' %}">{% translate "Manage announcements" %}</a>
+                <a class="button admin-secondary-button" href="{% url 'admin:website_staffmember_changelist' %}">{% translate "Manage staff" %}</a>
+                <p class="admin-dashboard-help">{% translate "Published announcements and active staff profiles appear on the public website." %}</p>
+            </section>
+        </div>
+    {% else %}
+        <section class="admin-dashboard-card staff-admin-dashboard">
+            <span class="admin-dashboard-eyebrow">{% translate "STAFF ACCESS" %}</span>
+            <h2>{% translate "Staff Dashboard" %}</h2>
+            <p>{% translate "Open your role-specific tools and reports." %}</p>
+            <a class="button" href="{% url 'staff_dashboard' %}">{% translate "Go to Staff Dashboard" %}</a>
+        </section>
+    {% endif %}
+</div>
+{% endblock %}

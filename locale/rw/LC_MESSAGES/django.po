@@ -1,0 +1,923 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: rw\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Home"
+msgstr "Ahabanza"
+
+msgid "About Us"
+msgstr "Abo turi bo"
+
+msgid "Our Activities"
+msgstr "Ibikorwa byacu"
+
+msgid "Technology"
+msgstr "Ikoranabuhanga"
+
+msgid "Our Impact"
+msgstr "Umusaruro wacu"
+
+msgid "Contact Us"
+msgstr "Twandikire"
+
+msgid "Agriculture • Youth Empowerment • Innovation"
+msgstr "Ubuhinzi • Guteza imbere urubyiruko • Udushya"
+
+msgid "© 2026 Kirehe Agri Value Youth Network Ltd. All rights reserved."
+msgstr "© 2026 Kirehe Agri Value Youth Network Ltd. Uburenganzira bwose burarinzwe."
+
+msgid "YOUTH • AGRICULTURE • INNOVATION"
+msgstr "URUBYIRUKO • UBUHINZI • UDUSHYA"
+
+msgid "Growing Agriculture."
+msgstr "Duteza imbere ubuhinzi."
+
+msgid "Empowering Youth."
+msgstr "Duha urubyiruko ubushobozi."
+
+msgid "Transforming Communities."
+msgstr "Duhindura imibereho y'abaturage."
+
+msgid "We are a youth-led agribusiness in Kirehe District, developing modern agriculture and livestock farming through innovation, technology and teamwork."
+msgstr "Turi ikigo cy'ubucuruzi bushingiye ku buhinzi kiyobowe n'urubyiruko mu Karere ka Kirehe. Duteza imbere ubuhinzi bugezweho n'ubworozi dukoresheje udushya, ikoranabuhanga n'imikoranire."
+
+msgid "Discover Our Company"
+msgstr "Menya ikigo cyacu"
+
+msgid "Explore Activities"
+msgstr "Reba ibikorwa byacu"
+
+msgid "Language"
+msgstr "Ururimi"
+
+msgid "Change language"
+msgstr "Hindura ururimi"
+
+msgid "KAVYNET IT developer"
+msgstr "Umutekinike wa KAVYNET IT"
+
+msgid "DEVELOPER"
+msgstr "UMUHANGA MU IKORANABUHANGA"
+
+msgid "📍 Rebero, Gatore, Kirehe, Rwanda"
+msgstr "📍 Rebero, Gatore, Kirehe, Rwanda"
+
+msgid "Modern Agriculture"
+msgstr "Ubuhinzi bugezweho"
+
+msgid "Building a productive and sustainable future"
+msgstr "Kubaka ejo hazaza harambye kandi hateye imbere"
+
+msgid "Youth Members"
+msgstr "Urubyiruko rw'abanyamuryango"
+
+msgid "Company Land"
+msgstr "Ubutaka bw'ikigo"
+
+msgid "Members' Farming Land"
+msgstr "Ubutaka bw'abanyamuryango buhingwaho"
+
+msgid "Initial Poultry Project"
+msgstr "Umushinga wa mbere w'ubworozi bw'inkoko"
+
+msgid "Agriculture for development"
+msgstr "Ubuhinzi buzana iterambere"
+
+msgid "WHO WE ARE"
+msgstr "ABO TURI BO"
+
+msgid "Building a Better Future Through Modern Agriculture"
+msgstr "Kubaka ejo hazaza heza binyuze mu buhinzi bugezweho"
+
+msgid "KIREHE AGRI VALUE YOUTH NETWORK Ltd is a youth-led agribusiness company based in Kirehe District, Rwanda. It brings young people together to develop professional agriculture, modern livestock farming and agricultural technology."
+msgstr "KIREHE AGRI VALUE YOUTH NETWORK Ltd ni ikigo cy'ubucuruzi bushingiye ku buhinzi kiyobowe n'urubyiruko, giherereye mu Karere ka Kirehe mu Rwanda. Gihuza urubyiruko kugira ngo biteze imbere ubuhinzi bw'umwuga, ubworozi bugezweho n'ikoranabuhanga mu buhinzi."
+
+msgid "Our work focuses on producing quality food, creating employment opportunities, increasing agricultural productivity and adding value to agricultural products."
+msgstr "Dushyira imbere gutanga ibiribwa byiza, guhanga imirimo, kongera umusaruro w'ubuhinzi no kongerera agaciro ibikomoka ku buhinzi."
+
+msgid "Get in Touch"
+msgstr "Twandikire"
+
+msgid "WHAT WE DO"
+msgstr "IBYO DUKORA"
+
+msgid "Our Main Activities"
+msgstr "Ibikorwa byacu by'ingenzi"
+
+msgid "We combine agricultural production, livestock and innovation."
+msgstr "Duhuza umusaruro w'ubuhinzi, ubworozi n'udushya."
+
+msgid "Crop Production"
+msgstr "Guhinga imyaka"
+
+msgid "Growing maize, vegetables, beans, legumes, fruits, avocados, chillies and other agricultural products."
+msgstr "Guhinga ibigori, imboga, ibishyimbo, ibinyamisogwe, imbuto, avoka, urusenda n'ibindi bihingwa."
+
+msgid "Poultry Farming"
+msgstr "Ubworozi bw'inkoko"
+
+msgid "Modern poultry production involving egg-laying chickens and broilers for quality food production."
+msgstr "Ubworozi bugezweho bw'inkoko zitera amagi n'iz'inyama kugira ngo tubone ibiribwa byiza."
+
+msgid "Smart Irrigation"
+msgstr "Kuhira imyaka mu buryo bugezweho"
+
+msgid "Using modern irrigation systems and soil sensors to improve water management and crop productivity."
+msgstr "Gukoresha uburyo bugezweho bwo kuhira n'ibipima ubutaka kugira ngo dukoreshe amazi neza kandi twongere umusaruro."
+
+msgid "Agricultural Drones"
+msgstr "Drones z'ubuhinzi"
+
+msgid "Exploring drone technology to support modern agricultural operations and farm management."
+msgstr "Gukoresha ikoranabuhanga rya drones mu bikorwa by'ubuhinzi bugezweho no gucunga imirima."
+
+msgid "Value Addition"
+msgstr "Kongera agaciro"
+
+msgid "Improving the value of agricultural products through processing, packaging and better market access."
+msgstr "Kongera agaciro k'ibikomoka ku buhinzi binyuze mu kubitunganya, kubipfunyika no kubigeza ku masoko."
+
+msgid "Youth Training"
+msgstr "Amahugurwa y'urubyiruko"
+
+msgid "Sharing modern farming knowledge and training young people and neighbouring farmers."
+msgstr "Gusangiza ubumenyi bugezweho mu buhinzi no guhugura urubyiruko n'abahinzi baturanye."
+
+msgid "AGRICULTURE MEETS TECHNOLOGY"
+msgstr "UBUHINZI BUKORESHA IKORANABUHANGA"
+
+msgid "Innovating Agriculture Through Technology"
+msgstr "Guteza imbere ubuhinzi binyuze mu ikoranabuhanga"
+
+msgid "We aim to integrate smart irrigation, agricultural drones and modern farming methods to improve productivity, manage resources and support sustainable agriculture."
+msgstr "Dushaka gukoresha uburyo bugezweho bwo kuhira, drones z'ubuhinzi n'ubundi buryo bushya kugira ngo twongere umusaruro, ducunge neza umutungo kandi duteze imbere ubuhinzi burambye."
+
+msgid "Work With Us"
+msgstr "Korana natwe"
+
+msgid "OUR VISION"
+msgstr "ICYEREKEZO CYACU"
+
+msgid "Creating Opportunities for the Community"
+msgstr "Guhanga amahirwe ku baturage"
+
+msgid "Employment"
+msgstr "Imirimo"
+
+msgid "Creating meaningful employment opportunities for young people and local communities."
+msgstr "Guhanga imirimo ifitiye akamaro urubyiruko n'abaturage bo mu gace kacu."
+
+msgid "Food Production"
+msgstr "Umusaruro w'ibiribwa"
+
+msgid "Increasing the availability of quality and affordable agricultural products."
+msgstr "Kongera ibikomoka ku buhinzi byiza kandi bihendutse biboneka ku isoko."
+
+msgid "Innovation"
+msgstr "Udushya"
+
+msgid "Introducing modern agricultural technologies and sustainable farming practices."
+msgstr "Gukoresha ikoranabuhanga rigezweho n'uburyo burambye bwo guhinga."
+
+msgid "Community Development"
+msgstr "Iterambere ry'abaturage"
+
+msgid "Working together to improve livelihoods and strengthen the agricultural economy."
+msgstr "Gukorana kugira ngo imibereho irusheho kuba myiza no guteza imbere ubukungu bushingiye ku buhinzi."
+
+msgid "CONTACT US"
+msgstr "TWANDIKIRE"
+
+msgid "Let's Grow Together"
+msgstr "Duteze imbere ubuhinzi dufatanyije"
+
+msgid "Partner with us to build a productive and sustainable agricultural future."
+msgstr "Fatanya natwe kubaka ejo hazaza h'ubuhinzi burambye kandi butanga umusaruro."
+
+msgid "Location:"
+msgstr "Aho duherereye:"
+
+msgid "Phone:"
+msgstr "Telefone:"
+
+msgid "Call Our Company"
+msgstr "Hamagara ikigo cyacu"
+
+msgid "Company Overview"
+msgstr "Incamake y’ikigo"
+
+msgid "Our Story"
+msgstr "Amateka yacu"
+
+msgid "Vision & Mission"
+msgstr "Icyerekezo n’inshingano"
+
+msgid "Our Values"
+msgstr "Indangagaciro zacu"
+
+msgid "Our Team"
+msgstr "Itsinda ryacu"
+
+msgid "Offices"
+msgstr "Ibiro"
+
+msgid "Policies and Guidelines"
+msgstr "Politiki n’amabwiriza"
+
+msgid "Kirehe Agri Value Youth Network Ltd logo"
+msgstr "Ikirango cya Kirehe Agri Value Youth Network Ltd"
+
+msgid "Homepage animation"
+msgstr "Amashusho y’urubuga rw’itangiriro"
+
+msgid "Animated maize field beside a lake, with an agricultural drone collecting water and irrigating crops"
+msgstr "Ishusho y’umurima w’ibigori uri iruhande rw’ikiyaga, drone y’ubuhinzi ivoma amazi ikuhira imyaka"
+
+msgid "COMPANY OVERVIEW"
+msgstr "INCAMAKE Y’IKIGO"
+
+msgid "Back to Company Overview"
+msgstr "Subira ku ncamake y’ikigo"
+
+msgid "OUR STORY"
+msgstr "AMATEKA YACU"
+
+msgid "Building opportunity through agriculture"
+msgstr "Gutanga amahirwe binyuze mu buhinzi"
+
+msgid "Our story is the work we are building in Kirehe: a youth-led network bringing people together around crop production, poultry farming and agricultural technology. Our 2027–2029 business plan focuses on productive farming, youth employment, value addition and stronger links to local markets."
+msgstr "Amateka yacu ni ibikorwa turimo kubaka i Kirehe: ihuriro riyobowe n’urubyiruko rihuza abantu mu buhinzi bw’imyaka, ubworozi bw’inkoko n’ikoranabuhanga mu buhinzi. Gahunda yacu y’ubucuruzi ya 2027–2029 yibanda ku buhinzi butanga umusaruro, imirimo y’urubyiruko, kongerera umusaruro agaciro no gukomeza isoko ry’imbere mu gihugu."
+
+msgid "OUR PURPOSE"
+msgstr "INTEGO YACU"
+
+msgid "Vision and Mission"
+msgstr "Icyerekezo n’inshingano"
+
+msgid "Our Vision"
+msgstr "Icyerekezo cyacu"
+
+msgid "A productive and sustainable agricultural economy where young people can build livelihoods and communities can access quality food."
+msgstr "Ubukungu bushingiye ku buhinzi butanga umusaruro kandi burambye, aho urubyiruko rwiteza imbere kandi abaturage bakabona ibiribwa byiza."
+
+msgid "Our Mission"
+msgstr "Inshingano yacu"
+
+msgid "We organize young people to grow crops and poultry, use modern irrigation and agricultural drone technology, add value to products and serve local markets."
+msgstr "Duhuza urubyiruko mu buhinzi bw’imyaka n’ubworozi bw’inkoko, gukoresha kuhira imyaka bigezweho na drone z’ubuhinzi, kongerera agaciro umusaruro no kugeza ibicuruzwa ku masoko yo hafi."
+
+msgid "WHAT GUIDES US"
+msgstr "IBITURANGA"
+
+msgid "These principles guide how we work with young people, grow food and adopt agricultural technology."
+msgstr "Izi ndangagaciro zituyobora mu gukorana n’urubyiruko, guhinga ibiribwa no gukoresha ikoranabuhanga mu buhinzi."
+
+msgid "Youth Empowerment"
+msgstr "Guteza imbere urubyiruko"
+
+msgid "Create meaningful opportunities for young people through productive agriculture."
+msgstr "Guhanga amahirwe afatika ku rubyiruko binyuze mu buhinzi butanga umusaruro."
+
+msgid "Teamwork"
+msgstr "Gukorera hamwe"
+
+msgid "Work together and share knowledge to reach common goals."
+msgstr "Gukorera hamwe no gusangira ubumenyi kugira ngo tugere ku ntego duhuriraho."
+
+msgid "Sustainability"
+msgstr "Kuramba"
+
+msgid "Use land and water responsibly while building long-term productivity."
+msgstr "Gukoresha ubutaka n’amazi neza no kubaka umusaruro urambye."
+
+msgid "OUR PEOPLE"
+msgstr "ABANTU BACU"
+
+msgid "A youth-led team growing together"
+msgstr "Itsinda ry’urubyiruko riteza imbere hamwe"
+
+msgid "Our network brings together 100 youth members working toward shared goals in crop production, poultry farming and agricultural technology."
+msgstr "Ihuriro ryacu rihuza abanyamuryango 100 b’urubyiruko baharanira intego bahuriyeho mu buhinzi bw’imyaka, ubworozi bw’inkoko n’ikoranabuhanga mu buhinzi."
+
+msgid "WHERE WE WORK"
+msgstr "AHO DUKORERA"
+
+msgid "Our Offices and Operations"
+msgstr "Ibiro n’ibikorwa byacu"
+
+msgid "Rebero, Muganza, Gatore, Kirehe District, Eastern Province, Rwanda"
+msgstr "Rebero, Muganza, Gatore, Akarere ka Kirehe, Intara y’Iburasirazuba, u Rwanda"
+
+msgid "HOW WE WORK"
+msgstr "UBURYO DUKORAMO"
+
+msgid "Our operating guidelines emphasize responsible use of land and water, safe food production and handling, appropriate use of agricultural technology, and respectful participation by young people and the wider community."
+msgstr "Amabwiriza yacu ashimangira gukoresha neza ubutaka n’amazi, gutunganya no kubika ibiribwa mu buryo bwizewe, gukoresha ikoranabuhanga ry’ubuhinzi uko bikwiye no guha urubyiruko n’abaturage uruhare bubahana."
+
+msgid "Our 2027–2029 business plan focuses on four connected areas of agricultural production and technology."
+msgstr "Gahunda yacu y’ubucuruzi ya 2027–2029 yibanda ku nzego enye zifitanye isano z’umusaruro w’ubuhinzi n’ikoranabuhanga."
+
+msgid "Producing vegetables, maize, beans and other legumes, chili, fruits, and seedlings for local markets."
+msgstr "Guhinga imboga, ibigori, ibishyimbo n’ibindi binyamisogwe, urusenda, imbuto n’ingemwe bigenewe amasoko yo hafi."
+
+msgid "Developing egg and broiler production, starting with 1,000 birds and planning to grow toward 3,000."
+msgstr "Guteza imbere umusaruro w’amagi n’inkoko z’inyama, dutangirira ku nkoko 1.000 tukazongera zikagera kuri 3.000."
+
+msgid "Applying irrigation systems and soil sensors to manage water efficiently and support reliable crop production."
+msgstr "Gukoresha uburyo bwo kuhira n’ibyuma bipima ubutaka kugira ngo amazi akoreshwe neza kandi umusaruro w’imyaka wizerwe."
+
+msgid "Using agricultural drone technology and services to support farm operations and modern production."
+msgstr "Gukoresha ikoranabuhanga na serivisi za drone z’ubuhinzi mu gufasha ibikorwa by’imirima n’umusaruro ugezweho."
+
+msgid "Serving local food markets"
+msgstr "Kugeza ibiribwa ku masoko yo hafi"
+
+msgid "Our planned customers include households, schools, hospitals, shops, hotels and restaurants, and food-processing businesses."
+msgstr "Abakiriya bacu barimo ingo, amashuri, ibitaro, amaduka, amahoteli n’amaresitora, hamwe n’inganda zitunganya ibiribwa."
+
+msgid "Announcements"
+msgstr "Amatangazo"
+
+msgid "NEWS AND UPDATES"
+msgstr "AMAKURU N’AMATANGAZO"
+
+msgid "Updates from the Board for our members and community."
+msgstr "Amakuru y’inama y’ubuyobozi agenewe abanyamuryango n’abaturage."
+
+msgid "Published on"
+msgstr "Byatangajwe ku wa"
+
+msgid "There are no announcements at this time."
+msgstr "Nta matangazo ahari muri iki gihe."
+
+msgid "Our Technology"
+msgstr "Ikoranabuhanga ryacu"
+
+msgid "News & Announcements"
+msgstr "Amakuru n’amatangazo"
+
+msgid "Meet Our Staff"
+msgstr "Menya abakozi bacu"
+
+msgid "OUR STAFF"
+msgstr "ABAKOZI BACU"
+
+msgid "Get to know the people working with our network."
+msgstr "Menya abantu bakorana n’ihuriro ryacu."
+
+msgid "Email"
+msgstr "Imeyili"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Staff profiles will be added soon."
+msgstr "Umwirondoro w’abakozi uzashyirwa hano vuba."
+
+msgid "Harvested maize cobs"
+msgstr "Ibigori byasaruwe"
+
+msgid "Email will be added soon."
+msgstr "Imeyili izashyirwaho vuba."
+
+msgid "Staff photo will be added soon."
+msgstr "Ifoto izashyirwaho vuba."
+
+msgid "WhatsApp details will be added soon."
+msgstr "Amakuru ya WhatsApp azashyirwaho vuba."
+
+msgid "Edit staff details"
+msgstr "Hindura amakuru y’umukozi"
+
+msgid "Main navigation"
+msgstr "Ibikubiyemo nyamukuru"
+
+msgid "Admin Panel"
+msgstr "Ikibaho cy’ubuyobozi"
+
+msgid "Admin Login"
+msgstr "Kwinjira k’ubuyobozi"
+
+msgid "My Member Card"
+msgstr "Ikarita yanjye y’umunyamuryango"
+
+msgid "User Login"
+msgstr "Kwinjira k’umunyamuryango"
+
+msgid "Register"
+msgstr "Iyandikishe"
+
+msgid "Log out"
+msgstr "Sohoka"
+
+msgid "Website content, staff, and member registrations"
+msgstr "Ibiri ku rubuga, abakozi n’iyandikwa ry’abanyamuryango"
+
+msgid "Website home"
+msgstr "Ahabanza ku rubuga"
+
+msgid "Dashboard"
+msgstr "Imbonerahamwe y’ubuyobozi"
+
+msgid "All members"
+msgstr "Abanyamuryango bose"
+
+msgid "Admin navigation"
+msgstr "Ibikubiyemo by’ubuyobozi"
+
+msgid "Staff"
+msgstr "Abakozi"
+
+msgid "Member registration totals"
+msgstr "Umubare w’abanyamuryango biyandikishije"
+
+msgid "Total registered members"
+msgstr "Abanyamuryango bose biyandikishije"
+
+msgid "Pending registrations"
+msgstr "Abategereje kwemerwa"
+
+msgid "Total staff members"
+msgstr "Umubare w'abakozi bose"
+
+msgid "CONTENT MANAGEMENT"
+msgstr "IMICUNGIRE Y'IBIRIMO"
+
+msgid "Announcements and staff"
+msgstr "Amatangazo n'abakozi"
+
+msgid "Admin profile menu"
+msgstr "Ibikubiyemo by'umwirondoro w'umuyobozi"
+
+msgid "Admin profile"
+msgstr "Umwirondoro w'umuyobozi"
+
+msgid "admin profile"
+msgstr "umwirondoro w'umuyobozi"
+
+msgid "admin profiles"
+msgstr "imyirondoro y'abayobozi"
+
+msgid "profile photo"
+msgstr "ifoto y'umwirondoro"
+
+msgid "Profile photo"
+msgstr "Ifoto y'umwirondoro"
+
+msgid "Profile photo updated."
+msgstr "Ifoto y'umwirondoro yavuguruwe."
+
+msgid "Upload a profile photo for your administrator account."
+msgstr "Shyiraho ifoto y'umwirondoro wa konti y'ubuyobozi."
+
+msgid "Current profile photo"
+msgstr "Ifoto y'umwirondoro iriho"
+
+msgid "Choose a JPG, PNG, or other supported image file."
+msgstr "Hitamo ifoto yo mu bwoko bwa JPG, PNG cyangwa ubundi bwoko bwemewe."
+
+msgid "Save profile photo"
+msgstr "Bika ifoto y'umwirondoro"
+
+msgid "Back to dashboard"
+msgstr "Subira ku mbonerahamwe y'ubuyobozi"
+
+msgid "MEMBER MANAGEMENT"
+msgstr "IMICUNGIRE Y’ABANYAMURYANGO"
+
+msgid "Registered members"
+msgstr "Abanyamuryango biyandikishije"
+
+msgid "Review registrations, approve members, and manage member details."
+msgstr "Suzuma ubusabe, wemeze abanyamuryango kandi ucunge amakuru yabo."
+
+msgid "View all members"
+msgstr "Reba abanyamuryango bose"
+
+msgid "Review pending registrations"
+msgstr "Suzuma abasaba kwemerwa"
+
+msgid "To review: open pending registrations, select the members, choose Approve selected pending registrations or Reject selected pending registrations, then click Go."
+msgstr "Kugira ngo usuzume: fungura abasaba kwemerwa, hitamo abanyamuryango, uhitemo Kwemeza abasaba batoranyijwe cyangwa Kwanga abasaba batoranyijwe, hanyuma ukande Go."
+
+msgid "WEBSITE CONTENT"
+msgstr "IBIRI KU RUBUGA"
+
+msgid "Manage the website"
+msgstr "Cunga urubuga"
+
+msgid "Create announcements and add, edit, or remove staff profiles."
+msgstr "Kora amatangazo kandi wongere, uhindure cyangwa ukureho imyirondoro y’abakozi."
+
+msgid "Manage announcements"
+msgstr "Cunga amatangazo"
+
+msgid "Manage staff"
+msgstr "Cunga abakozi"
+
+msgid "Published announcements and active staff profiles appear on the public website."
+msgstr "Amatangazo yatangajwe n’imyirondoro y’abakozi bakora bigaragara ku rubuga rusange."
+
+msgid "JOIN OUR NETWORK"
+msgstr "INJIRA MU IHURIRO RYACU"
+
+msgid "Create an account"
+msgstr "Fungura konti"
+
+msgid "Your account will be available after an administrator approves your registration."
+msgstr "Konti yawe izakoreshwa nyuma y’uko umuyobozi yemeye ubusabe bwawe."
+
+msgid "Your unique 10-digit member number will be assigned after approval."
+msgstr "Nimero yihariye y’umunyamuryango igizwe n’imibare 10 izatangwa nyuma yo kwemezwa."
+
+msgid "Pending"
+msgstr "Birategerejwe"
+
+msgid "MEMBER CARD"
+msgstr "IKARITA Y’UMUNYAMURYANGO"
+
+msgid "National ID"
+msgstr "Indangamuntu"
+
+msgid "Member ID"
+msgstr "Indangamuntu y'umunyamuryango"
+
+msgid "Enter a 16-digit member ID."
+msgstr "Andika nimero y'umunyamuryango igizwe n'imibare 16."
+
+msgid "A member with this Member ID already exists."
+msgstr "Hari umunyamuryango ukoresha iyi nimero."
+
+msgid "Verified"
+msgstr "Bigenzuwe"
+
+msgid "Invalid"
+msgstr "Ntibyemewe"
+
+msgid "Checks the 16-digit format only."
+msgstr "Igenzura imiterere y'imibare 16 gusa."
+
+msgid "Phone"
+msgstr "Telefone"
+
+msgid "Your membership is waiting for administrator approval. This card will update when it is approved."
+msgstr "Ubusabe bwawe burategereje kwemezwa n’ubuyobozi. Iyi karita izahinduka nibwemezwa."
+
+msgid "Unable to check your status right now. Please refresh this page to try again."
+msgstr "Ntibishobotse kugenzura uko ubusabe bwawe buhagaze. Ongera ufungure uru rupapuro ugerageze nanone."
+
+msgid "Approved"
+msgstr "Byemejwe"
+
+msgid "Your membership is approved. You can download your member card."
+msgstr "Ubusabe bwawe bwemejwe. Ushobora gukuramo ikarita y’umunyamuryango."
+
+msgid "Member number"
+msgstr "Nimero y’umunyamuryango"
+
+msgid "Position"
+msgstr "Umwanya"
+
+msgid "An approval notification was sent to"
+msgstr "Ubutumwa bwo kwemeza bwoherejwe kuri"
+
+msgid "Your approval email could not be sent. Please contact the organization."
+msgstr "Imeri yo kwemeza ntiyoherejwe. Nyamuneka hamagara umuryango."
+
+msgid "Download card image"
+msgstr "Kuramo ishusho y'ikarita"
+
+msgid "Rejected"
+msgstr "Byanzwe"
+
+msgid "MEMBER REGISTRATION"
+msgstr "IYANDIKISHA RY’UMUNYAMURYANGO"
+
+msgid "Your registration was not approved. Please contact the organization for more information."
+msgstr "Ubusabe bwawe ntibwemejwe. Baza ikigo kugira ngo ubone ibisobanuro birambuye."
+
+msgid "Password requirements"
+msgstr "Amategeko y’ijambobanga"
+
+msgid "Must not be too similar to your username or email"
+msgstr "Ntigomba gusa cyane n’izina ukoresha cyangwa imeyili yawe"
+
+msgid "At least 8 characters"
+msgstr "Nibura inyuguti 8"
+
+msgid "Must not be a commonly used password"
+msgstr "Ntigomba kuba ijambobanga risanzwe rikoreshwa"
+
+msgid "Must not be entirely numeric"
+msgstr "Ntigomba kuba igizwe n’imibare gusa"
+
+msgid "Password matched"
+msgstr "Amagambo y’ibanga arahuye"
+
+msgid "Password doesn’t match"
+msgstr "Amagambo y’ibanga ntahuye"
+
+msgid "Submit registration"
+msgstr "Ohereza ubusabe"
+
+msgid "MEMBER ACCESS"
+msgstr "KWINJIRA KW’UMUNYAMURYANGO"
+
+msgid "Sign in with your approved account."
+msgstr "Injira ukoresheje konti yawe yemejwe."
+
+msgid "Sign in"
+msgstr "Injira"
+
+msgid "Country calling code"
+msgstr "Kode mpuzamahanga ya telefone"
+
+msgid "Country"
+msgstr "Igihugu"
+
+msgid "country"
+msgstr "igihugu"
+
+msgid "Province"
+msgstr "Intara"
+
+msgid "province"
+msgstr "intara"
+
+msgid "District"
+msgstr "Akarere"
+
+msgid "district"
+msgstr "akarere"
+
+msgid "Sector"
+msgstr "Umurenge"
+
+msgid "sector"
+msgstr "umurenge"
+
+msgid "Cell"
+msgstr "Akagari"
+
+msgid "cell"
+msgstr "akagari"
+
+msgid "Village"
+msgstr "Umudugudu"
+
+msgid "village"
+msgstr "umudugudu"
+
+msgid "Address"
+msgstr "Aderesi"
+
+msgid "Select a country"
+msgstr "Hitamo igihugu"
+
+msgid "Select a province"
+msgstr "Hitamo intara"
+
+msgid "Select a district"
+msgstr "Hitamo akarere"
+
+msgid "Select a sector"
+msgstr "Hitamo umurenge"
+
+msgid "Select a cell"
+msgstr "Hitamo akagari"
+
+msgid "Select a village"
+msgstr "Hitamo umudugudu"
+
+msgid "Address choices could not be loaded. Refresh the page and try again."
+msgstr "Ntibishobotse gupakurura amahitamo y'aderesi. Ongera ufungure uru rupapuro."
+
+msgid "e.g. 0788 123 456"
+msgstr "urugero: 0788 123 456"
+
+msgid "Enter the number without the country code."
+msgstr "Andika nimero udashyizemo kode y’igihugu."
+
+msgid "An account with this email already exists."
+msgstr "Konti ikoresha iyi imeyili isanzwe ihari."
+
+msgid "An account with this ID number already exists."
+msgstr "Konti ikoresha iyi ndangamuntu isanzwe ihari."
+
+msgid "Enter a valid phone number for the selected country."
+msgstr "Andika nimero ya telefone yemewe ijyanye n’igihugu wahisemo."
+
+msgid "The two password fields did not match."
+msgstr "Amagambo y’ibanga wanditse ntahuye."
+
+msgid "First name"
+msgstr "Izina rya mbere"
+
+msgid "Last name"
+msgstr "Izina ry’umuryango"
+
+msgid "Photo"
+msgstr "Ifoto"
+
+msgid "Approve selected pending registrations"
+msgstr "Emeza abasaba batoranyijwe"
+
+msgid "Reject selected pending registrations"
+msgstr "Anga abasaba batoranyijwe"
+
+msgid "%(count)s registration(s) approved."
+msgstr "Ubusabe %(count)s bwemejwe."
+
+msgid "Approval email could not be sent to: %(emails)s"
+msgstr "Imeri yo kwemeza ntiyoherejwe kuri: %(emails)s"
+
+msgid "Member %(number)s has no email address."
+msgstr "Umunyamuryango %(number)s nta aderesi ya imeyili afite."
+
+msgid "Your KAVY membership is approved"
+msgstr "Ubusabe bwawe bwo kuba umunyamuryango wa KAVY bwemejwe"
+
+msgid ""
+"Hello %(name)s,\n"
+"\n"
+"Your KAVY membership registration has been approved.\n"
+"Your member number is %(number)s.\n"
+"\n"
+"You can now sign in and download your member card."
+msgstr ""
+"Muraho %(name)s,\n"
+"\n"
+"Ubusabe bwawe bwo kuba umunyamuryango wa KAVY bwemejwe.\n"
+"Nimero yawe y’umunyamuryango ni %(number)s.\n"
+"\n"
+"Ubu ushobora kwinjira no gukuramo ikarita yawe y’umunyamuryango."
+
+msgid "Enter a 10-digit member number starting with 2026."
+msgstr "Andika nimero y’umunyamuryango igizwe n’imibare 10 itangirana na 2026."
+
+msgid "%(count)s registration(s) rejected."
+msgstr "Ubusabe %(count)s bwanze."
+
+msgid "registration status"
+msgstr "uko ubusabe buhagaze"
+
+msgid "Pending approval"
+msgstr "Bitegereje kwemezwa"
+
+msgid "Member"
+msgstr "Umunyamuryango"
+
+msgid "No photo"
+msgstr "Nta foto"
+
+msgid "Status"
+msgstr "Imiterere"
+
+msgid "Admin / system account"
+msgstr "Konti y’ubuyobozi cyangwa sisitemu"
+
+msgid "KAVY Admin"
+msgstr "Ubuyobozi bwa KAVY"
+
+msgid "KAVY Administration"
+msgstr "Ubuyobozi bwa KAVY"
+
+msgid "Manage website content and registrations"
+msgstr "Cunga ibiri ku rubuga n’iyandikwa"
+
+msgid "Publish selected announcements"
+msgstr "Tangaza amatangazo yatoranyijwe"
+
+msgid "Unpublish selected announcements"
+msgstr "Hagarika gutangaza amatangazo yatoranyijwe"
+
+msgid "Apply useful agricultural technology and improve how we produce."
+msgstr "Koresha ikoranabuhanga ry’ubuhinzi rifite akamaro kandi unoze umusaruro."
+
+msgid "Ascension Island"
+msgstr "Ikirwa cya Ascension"
+
+msgid "Tristan da Cunha"
+msgstr "Tristan da Cunha"
+
+msgid "Kosovo"
+msgstr "Kosovo"
+
+msgid "title"
+msgstr "umutwe"
+
+msgid "message"
+msgstr "ubutumwa"
+
+msgid "publish date"
+msgstr "itariki yo gutangaza"
+
+msgid "published"
+msgstr "byatangajwe"
+
+msgid "Only published announcements are visible to website visitors."
+msgstr "Abasura urubuga babona gusa amatangazo yatangajwe."
+
+msgid "created"
+msgstr "byakozwe"
+
+msgid "updated"
+msgstr "byavuguruwe"
+
+msgid "announcement"
+msgstr "itangazo"
+
+msgid "announcements"
+msgstr "amatangazo"
+
+msgid "Rwanda National ID number"
+msgstr "Nimero y’indangamuntu y’u Rwanda"
+
+msgid "Enter the 16 digits from your Rwanda National ID."
+msgstr "Andika imibare 16 iri ku ndangamuntu y’u Rwanda."
+
+msgid "phone number"
+msgstr "nimero ya telefone"
+
+msgid "Enter 8 to 15 digits, optionally prefixed with +."
+msgstr "Andika imibare 8 kugeza kuri 15, ushobora kubanziriza na +."
+
+msgid "photo"
+msgstr "ifoto"
+
+msgid "registered"
+msgstr "yiyandikishije"
+
+msgid "registered member"
+msgstr "umunyamuryango wiyandikishije"
+
+msgid "registered members"
+msgstr "abanyamuryango biyandikishije"
+
+msgid "name"
+msgstr "izina"
+
+msgid "position"
+msgstr "umwanya"
+
+msgid "email"
+msgstr "imeyili"
+
+msgid "WhatsApp number"
+msgstr "nimero ya WhatsApp"
+
+msgid "Enter 8 to 15 digits, including the country code."
+msgstr "Andika imibare 8 kugeza kuri 15, harimo na kode y’igihugu."
+
+msgid "Use digits only and include the country code."
+msgstr "Koresha imibare gusa kandi ushyiremo kode y’igihugu."
+
+msgid "display order"
+msgstr "uko bikurikirana"
+
+msgid "show on website"
+msgstr "bigaragare ku rubuga"
+
+msgid "staff member"
+msgstr "umukozi"
+
+msgid "staff members"
+msgstr "abakozi"
+
+msgid "KAVY Approved Member Card"
+msgstr "Ikarita y’umunyamuryango wa KAVY yemejwe"
+
+msgid "APPROVED MEMBER"
+msgstr "UMUNYAMURYANGO WEMEJWE"
+
+msgid "Change password"
+msgstr "Hindura ijambobanga"
+
+msgid "Password"
+msgstr "Ijambobanga"
+
+msgid "Password confirmation"
+msgstr "Emeza ijambobanga"
+
+msgid "Phone number"
+msgstr "Nimero ya telefone"
+
+msgid "Card language"
+msgstr "Ururimi rw'ikarita"
+
+msgid "Names"
+msgstr "Amazina"
+
+msgid "Sex"
+msgstr "Igitsina"
+
+msgid "Birth date"
+msgstr "Itariki y'amavuko"
+
+msgid "Female"
+msgstr "Gore"
+
+msgid "Male"
+msgstr "Gabo"

@@ -1,0 +1,20 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "User Login" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page">
+    <div class="section-heading">
+        <span class="section-label">{% translate "MEMBER ACCESS" %}</span>
+        <h1>{% translate "User Login" %}</h1>
+        <p>{% translate "Sign in with your approved account." %}</p>
+    </div>
+    <form class="account-form" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+        <button class="account-submit" type="submit">{% translate "Sign in" %}</button>
+    </form>
+</section>
+{% endblock %}

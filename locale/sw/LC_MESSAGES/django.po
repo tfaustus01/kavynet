@@ -1,0 +1,923 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sw\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Home"
+msgstr "Nyumbani"
+
+msgid "About Us"
+msgstr "Kuhusu Sisi"
+
+msgid "Our Activities"
+msgstr "Shughuli Zetu"
+
+msgid "Technology"
+msgstr "Teknolojia"
+
+msgid "Our Impact"
+msgstr "Matokeo Yetu"
+
+msgid "Contact Us"
+msgstr "Wasiliana Nasi"
+
+msgid "Agriculture • Youth Empowerment • Innovation"
+msgstr "Kilimo • Uwezeshaji wa Vijana • Ubunifu"
+
+msgid "© 2026 Kirehe Agri Value Youth Network Ltd. All rights reserved."
+msgstr "© 2026 Kirehe Agri Value Youth Network Ltd. Haki zote zimehifadhiwa."
+
+msgid "YOUTH • AGRICULTURE • INNOVATION"
+msgstr "VIJANA • KILIMO • UBUNIFU"
+
+msgid "Growing Agriculture."
+msgstr "Kukuza Kilimo."
+
+msgid "Empowering Youth."
+msgstr "Kuwawezesha Vijana."
+
+msgid "Transforming Communities."
+msgstr "Kubadilisha Jamii."
+
+msgid "We are a youth-led agribusiness in Kirehe District, developing modern agriculture and livestock farming through innovation, technology and teamwork."
+msgstr "Sisi ni biashara ya kilimo inayoongozwa na vijana katika Wilaya ya Kirehe. Tunaendeleza kilimo cha kisasa na ufugaji kupitia ubunifu, teknolojia na ushirikiano."
+
+msgid "Discover Our Company"
+msgstr "Fahamu Kampuni Yetu"
+
+msgid "Explore Activities"
+msgstr "Tazama Shughuli Zetu"
+
+msgid "Language"
+msgstr "Lugha"
+
+msgid "Change language"
+msgstr "Badilisha lugha"
+
+msgid "KAVYNET IT developer"
+msgstr "Msanidi wa programu wa KAVYNET IT"
+
+msgid "DEVELOPER"
+msgstr "MSANIDI WA PROGRAMU"
+
+msgid "📍 Rebero, Gatore, Kirehe, Rwanda"
+msgstr "📍 Rebero, Gatore, Kirehe, Rwanda"
+
+msgid "Modern Agriculture"
+msgstr "Kilimo cha Kisasa"
+
+msgid "Building a productive and sustainable future"
+msgstr "Kujenga mustakabali wenye tija na endelevu"
+
+msgid "Youth Members"
+msgstr "Wanachama Vijana"
+
+msgid "Company Land"
+msgstr "Ardhi ya Kampuni"
+
+msgid "Members' Farming Land"
+msgstr "Ardhi ya Kilimo ya Wanachama"
+
+msgid "Initial Poultry Project"
+msgstr "Mradi wa Awali wa Ufugaji wa Kuku"
+
+msgid "Agriculture for development"
+msgstr "Kilimo kwa maendeleo"
+
+msgid "WHO WE ARE"
+msgstr "SISI NI NANI"
+
+msgid "Building a Better Future Through Modern Agriculture"
+msgstr "Kujenga Mustakabali Bora Kupitia Kilimo cha Kisasa"
+
+msgid "KIREHE AGRI VALUE YOUTH NETWORK Ltd is a youth-led agribusiness company based in Kirehe District, Rwanda. It brings young people together to develop professional agriculture, modern livestock farming and agricultural technology."
+msgstr "KIREHE AGRI VALUE YOUTH NETWORK Ltd ni kampuni ya biashara ya kilimo inayoongozwa na vijana iliyoko Wilaya ya Kirehe, Rwanda. Inawaleta vijana pamoja kuendeleza kilimo cha kitaalamu, ufugaji wa kisasa na teknolojia ya kilimo."
+
+msgid "Our work focuses on producing quality food, creating employment opportunities, increasing agricultural productivity and adding value to agricultural products."
+msgstr "Kazi yetu inalenga kuzalisha chakula bora, kutengeneza nafasi za ajira, kuongeza uzalishaji wa kilimo na kuongeza thamani ya mazao."
+
+msgid "Get in Touch"
+msgstr "Wasiliana Nasi"
+
+msgid "WHAT WE DO"
+msgstr "TUNACHOFANYA"
+
+msgid "Our Main Activities"
+msgstr "Shughuli Zetu Kuu"
+
+msgid "We combine agricultural production, livestock and innovation."
+msgstr "Tunaunganisha uzalishaji wa kilimo, ufugaji na ubunifu."
+
+msgid "Crop Production"
+msgstr "Uzalishaji wa Mazao"
+
+msgid "Growing maize, vegetables, beans, legumes, fruits, avocados, chillies and other agricultural products."
+msgstr "Kulima mahindi, mboga, maharagwe, jamii ya kunde, matunda, parachichi, pilipili na mazao mengine."
+
+msgid "Poultry Farming"
+msgstr "Ufugaji wa Kuku"
+
+msgid "Modern poultry production involving egg-laying chickens and broilers for quality food production."
+msgstr "Ufugaji wa kisasa wa kuku wa mayai na kuku wa nyama kwa ajili ya kuzalisha chakula bora."
+
+msgid "Smart Irrigation"
+msgstr "Umwagiliaji Mahiri"
+
+msgid "Using modern irrigation systems and soil sensors to improve water management and crop productivity."
+msgstr "Kutumia mifumo ya kisasa ya umwagiliaji na vihisi vya udongo kuboresha matumizi ya maji na uzalishaji wa mazao."
+
+msgid "Agricultural Drones"
+msgstr "Droni za Kilimo"
+
+msgid "Exploring drone technology to support modern agricultural operations and farm management."
+msgstr "Kuchunguza teknolojia ya droni kusaidia shughuli za kisasa za kilimo na usimamizi wa mashamba."
+
+msgid "Value Addition"
+msgstr "Kuongeza Thamani"
+
+msgid "Improving the value of agricultural products through processing, packaging and better market access."
+msgstr "Kuongeza thamani ya mazao kupitia uchakataji, ufungashaji na upatikanaji bora wa masoko."
+
+msgid "Youth Training"
+msgstr "Mafunzo kwa Vijana"
+
+msgid "Sharing modern farming knowledge and training young people and neighbouring farmers."
+msgstr "Kushiriki maarifa ya kisasa ya kilimo na kuwafundisha vijana pamoja na wakulima jirani."
+
+msgid "AGRICULTURE MEETS TECHNOLOGY"
+msgstr "KILIMO NA TEKNOLOJIA"
+
+msgid "Innovating Agriculture Through Technology"
+msgstr "Kubuni Kilimo Kupitia Teknolojia"
+
+msgid "We aim to integrate smart irrigation, agricultural drones and modern farming methods to improve productivity, manage resources and support sustainable agriculture."
+msgstr "Tunalenga kuunganisha umwagiliaji mahiri, droni za kilimo na mbinu za kisasa ili kuongeza uzalishaji, kusimamia rasilimali na kusaidia kilimo endelevu."
+
+msgid "Work With Us"
+msgstr "Fanya Kazi Nasi"
+
+msgid "OUR VISION"
+msgstr "DIRA YETU"
+
+msgid "Creating Opportunities for the Community"
+msgstr "Kuunda Fursa kwa Jamii"
+
+msgid "Employment"
+msgstr "Ajira"
+
+msgid "Creating meaningful employment opportunities for young people and local communities."
+msgstr "Kuunda nafasi za ajira zenye manufaa kwa vijana na jamii za eneo hili."
+
+msgid "Food Production"
+msgstr "Uzalishaji wa Chakula"
+
+msgid "Increasing the availability of quality and affordable agricultural products."
+msgstr "Kuongeza upatikanaji wa mazao bora ya kilimo kwa bei nafuu."
+
+msgid "Innovation"
+msgstr "Ubunifu"
+
+msgid "Introducing modern agricultural technologies and sustainable farming practices."
+msgstr "Kuleta teknolojia za kisasa za kilimo na mbinu endelevu za uzalishaji."
+
+msgid "Community Development"
+msgstr "Maendeleo ya Jamii"
+
+msgid "Working together to improve livelihoods and strengthen the agricultural economy."
+msgstr "Kushirikiana kuboresha maisha na kuimarisha uchumi wa kilimo."
+
+msgid "CONTACT US"
+msgstr "WASILIANA NASI"
+
+msgid "Let's Grow Together"
+msgstr "Tukue Pamoja"
+
+msgid "Partner with us to build a productive and sustainable agricultural future."
+msgstr "Shirikiana nasi kujenga mustakabali wa kilimo wenye tija na endelevu."
+
+msgid "Location:"
+msgstr "Mahali:"
+
+msgid "Phone:"
+msgstr "Simu:"
+
+msgid "Call Our Company"
+msgstr "Piga Simu kwa Kampuni Yetu"
+
+msgid "Company Overview"
+msgstr "Maelezo ya Kampuni"
+
+msgid "Our Story"
+msgstr "Historia Yetu"
+
+msgid "Vision & Mission"
+msgstr "Maono na Dhamira"
+
+msgid "Our Values"
+msgstr "Maadili Yetu"
+
+msgid "Our Team"
+msgstr "Timu Yetu"
+
+msgid "Offices"
+msgstr "Ofisi"
+
+msgid "Policies and Guidelines"
+msgstr "Sera na Miongozo"
+
+msgid "Kirehe Agri Value Youth Network Ltd logo"
+msgstr "Nembo ya Kirehe Agri Value Youth Network Ltd"
+
+msgid "Homepage animation"
+msgstr "Uhuishaji wa ukurasa wa mwanzo"
+
+msgid "Animated maize field beside a lake, with an agricultural drone collecting water and irrigating crops"
+msgstr "Shamba la mahindi lililohuishwa kando ya ziwa, huku droni ya kilimo ikichota maji na kumwagilia mimea"
+
+msgid "COMPANY OVERVIEW"
+msgstr "MAELEZO YA KAMPUNI"
+
+msgid "Back to Company Overview"
+msgstr "Rudi kwenye maelezo ya kampuni"
+
+msgid "OUR STORY"
+msgstr "HISTORIA YETU"
+
+msgid "Building opportunity through agriculture"
+msgstr "Kuunda fursa kupitia kilimo"
+
+msgid "Our story is the work we are building in Kirehe: a youth-led network bringing people together around crop production, poultry farming and agricultural technology. Our 2027–2029 business plan focuses on productive farming, youth employment, value addition and stronger links to local markets."
+msgstr "Historia yetu ni kazi tunayoijenga Kirehe: mtandao unaoongozwa na vijana unaowaunganisha watu katika uzalishaji wa mazao, ufugaji wa kuku na teknolojia ya kilimo. Mpango wetu wa biashara wa 2027–2029 unalenga kilimo chenye tija, ajira kwa vijana, kuongeza thamani ya mazao na kuimarisha uhusiano na masoko ya ndani."
+
+msgid "OUR PURPOSE"
+msgstr "KUSUDI LETU"
+
+msgid "Vision and Mission"
+msgstr "Maono na Dhamira"
+
+msgid "Our Vision"
+msgstr "Maono Yetu"
+
+msgid "A productive and sustainable agricultural economy where young people can build livelihoods and communities can access quality food."
+msgstr "Uchumi wa kilimo wenye tija na endelevu ambamo vijana wanaweza kujenga maisha yao na jamii kupata chakula bora."
+
+msgid "Our Mission"
+msgstr "Dhamira Yetu"
+
+msgid "We organize young people to grow crops and poultry, use modern irrigation and agricultural drone technology, add value to products and serve local markets."
+msgstr "Tunawaunganisha vijana kulima mazao na kufuga kuku, kutumia umwagiliaji wa kisasa na droni za kilimo, kuongeza thamani ya bidhaa na kuhudumia masoko ya ndani."
+
+msgid "WHAT GUIDES US"
+msgstr "KANUNI ZINAZOTUONGOZA"
+
+msgid "These principles guide how we work with young people, grow food and adopt agricultural technology."
+msgstr "Kanuni hizi zinaongoza jinsi tunavyofanya kazi na vijana, kuzalisha chakula na kutumia teknolojia ya kilimo."
+
+msgid "Youth Empowerment"
+msgstr "Uwezeshaji wa Vijana"
+
+msgid "Create meaningful opportunities for young people through productive agriculture."
+msgstr "Kuunda fursa zenye maana kwa vijana kupitia kilimo chenye tija."
+
+msgid "Teamwork"
+msgstr "Kazi ya Pamoja"
+
+msgid "Work together and share knowledge to reach common goals."
+msgstr "Kushirikiana na kubadilishana maarifa ili kufikia malengo ya pamoja."
+
+msgid "Sustainability"
+msgstr "Uendelevu"
+
+msgid "Use land and water responsibly while building long-term productivity."
+msgstr "Kutumia ardhi na maji kwa uwajibikaji huku tukijenga tija ya muda mrefu."
+
+msgid "OUR PEOPLE"
+msgstr "WATU WETU"
+
+msgid "A youth-led team growing together"
+msgstr "Timu inayoongozwa na vijana inayokua pamoja"
+
+msgid "Our network brings together 100 youth members working toward shared goals in crop production, poultry farming and agricultural technology."
+msgstr "Mtandao wetu unawaunganisha wanachama vijana 100 wanaofanya kazi kufikia malengo ya pamoja katika uzalishaji wa mazao, ufugaji wa kuku na teknolojia ya kilimo."
+
+msgid "WHERE WE WORK"
+msgstr "TUNAPOFANYA KAZI"
+
+msgid "Our Offices and Operations"
+msgstr "Ofisi na Shughuli Zetu"
+
+msgid "Rebero, Muganza, Gatore, Kirehe District, Eastern Province, Rwanda"
+msgstr "Rebero, Muganza, Gatore, Wilaya ya Kirehe, Mkoa wa Mashariki, Rwanda"
+
+msgid "HOW WE WORK"
+msgstr "JINSI TUNAVYOFANYA KAZI"
+
+msgid "Our operating guidelines emphasize responsible use of land and water, safe food production and handling, appropriate use of agricultural technology, and respectful participation by young people and the wider community."
+msgstr "Miongozo yetu inasisitiza matumizi ya ardhi na maji kwa uwajibikaji, uzalishaji na ushughulikiaji salama wa chakula, matumizi sahihi ya teknolojia ya kilimo, na ushiriki wa heshima wa vijana na jamii kwa ujumla."
+
+msgid "Our 2027–2029 business plan focuses on four connected areas of agricultural production and technology."
+msgstr "Mpango wetu wa biashara wa 2027–2029 unalenga maeneo manne yanayohusiana ya uzalishaji wa kilimo na teknolojia."
+
+msgid "Producing vegetables, maize, beans and other legumes, chili, fruits, and seedlings for local markets."
+msgstr "Kuzalisha mboga, mahindi, maharagwe na mikunde mingine, pilipili, matunda na miche kwa ajili ya masoko ya ndani."
+
+msgid "Developing egg and broiler production, starting with 1,000 birds and planning to grow toward 3,000."
+msgstr "Kuendeleza uzalishaji wa mayai na kuku wa nyama, tukianza na kuku 1,000 na kupanga kufikia 3,000."
+
+msgid "Applying irrigation systems and soil sensors to manage water efficiently and support reliable crop production."
+msgstr "Kutumia mifumo ya umwagiliaji na vihisi vya udongo kusimamia maji kwa ufanisi na kusaidia uzalishaji wa mazao unaotegemewa."
+
+msgid "Using agricultural drone technology and services to support farm operations and modern production."
+msgstr "Kutumia teknolojia na huduma za droni za kilimo kusaidia shughuli za shamba na uzalishaji wa kisasa."
+
+msgid "Serving local food markets"
+msgstr "Kuhudumia masoko ya chakula ya ndani"
+
+msgid "Our planned customers include households, schools, hospitals, shops, hotels and restaurants, and food-processing businesses."
+msgstr "Wateja tunaowalenga ni pamoja na kaya, shule, hospitali, maduka, hoteli na migahawa, pamoja na biashara za kusindika chakula."
+
+msgid "Announcements"
+msgstr "Matangazo"
+
+msgid "NEWS AND UPDATES"
+msgstr "HABARI NA TAARIFA"
+
+msgid "Updates from the Board for our members and community."
+msgstr "Taarifa kutoka kwa Bodi kwa wanachama na jamii yetu."
+
+msgid "Published on"
+msgstr "Imechapishwa tarehe"
+
+msgid "There are no announcements at this time."
+msgstr "Hakuna matangazo kwa sasa."
+
+msgid "Our Technology"
+msgstr "Teknolojia Yetu"
+
+msgid "News & Announcements"
+msgstr "Habari na Matangazo"
+
+msgid "Meet Our Staff"
+msgstr "Kutana na Wafanyakazi Wetu"
+
+msgid "OUR STAFF"
+msgstr "WAFANYAKAZI WETU"
+
+msgid "Get to know the people working with our network."
+msgstr "Fahamu watu wanaofanya kazi na mtandao wetu."
+
+msgid "Email"
+msgstr "Barua pepe"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Staff profiles will be added soon."
+msgstr "Wasifu wa wafanyakazi utaongezwa hivi karibuni."
+
+msgid "Harvested maize cobs"
+msgstr "Mahindi yaliyovunwa"
+
+msgid "Email will be added soon."
+msgstr "Barua pepe itaongezwa hivi karibuni."
+
+msgid "Staff photo will be added soon."
+msgstr "Picha itaongezwa hivi karibuni."
+
+msgid "WhatsApp details will be added soon."
+msgstr "Taarifa za WhatsApp zitaongezwa hivi karibuni."
+
+msgid "Edit staff details"
+msgstr "Hariri maelezo ya mfanyakazi"
+
+msgid "Main navigation"
+msgstr "Menyu kuu"
+
+msgid "Admin Panel"
+msgstr "Dashibodi ya msimamizi"
+
+msgid "Admin Login"
+msgstr "Ingia kama msimamizi"
+
+msgid "My Member Card"
+msgstr "Kadi Yangu ya Uanachama"
+
+msgid "User Login"
+msgstr "Ingia kama mwanachama"
+
+msgid "Register"
+msgstr "Jisajili"
+
+msgid "Log out"
+msgstr "Ondoka"
+
+msgid "Website content, staff, and member registrations"
+msgstr "Maudhui ya tovuti, wafanyakazi na usajili wa wanachama"
+
+msgid "Website home"
+msgstr "Ukurasa wa mwanzo wa tovuti"
+
+msgid "Dashboard"
+msgstr "Dashibodi"
+
+msgid "All members"
+msgstr "Wanachama wote"
+
+msgid "Admin navigation"
+msgstr "Menyu ya msimamizi"
+
+msgid "Staff"
+msgstr "Wafanyakazi"
+
+msgid "Member registration totals"
+msgstr "Jumla za usajili wa wanachama"
+
+msgid "Total registered members"
+msgstr "Jumla ya wanachama waliosajiliwa"
+
+msgid "Pending registrations"
+msgstr "Usajili unaosubiri"
+
+msgid "Total staff members"
+msgstr "Jumla ya wafanyakazi"
+
+msgid "CONTENT MANAGEMENT"
+msgstr "USIMAMIZI WA MAUDHUI"
+
+msgid "Announcements and staff"
+msgstr "Matangazo na wafanyakazi"
+
+msgid "Admin profile menu"
+msgstr "Menyu ya wasifu wa msimamizi"
+
+msgid "Admin profile"
+msgstr "Wasifu wa msimamizi"
+
+msgid "admin profile"
+msgstr "wasifu wa msimamizi"
+
+msgid "admin profiles"
+msgstr "wasifu wa wasimamizi"
+
+msgid "profile photo"
+msgstr "picha ya wasifu"
+
+msgid "Profile photo"
+msgstr "Picha ya wasifu"
+
+msgid "Profile photo updated."
+msgstr "Picha ya wasifu imesasishwa."
+
+msgid "Upload a profile photo for your administrator account."
+msgstr "Pakia picha ya wasifu kwa akaunti yako ya msimamizi."
+
+msgid "Current profile photo"
+msgstr "Picha ya sasa ya wasifu"
+
+msgid "Choose a JPG, PNG, or other supported image file."
+msgstr "Chagua faili ya picha ya JPG, PNG, au aina nyingine inayotumika."
+
+msgid "Save profile photo"
+msgstr "Hifadhi picha ya wasifu"
+
+msgid "Back to dashboard"
+msgstr "Rudi kwenye dashibodi"
+
+msgid "MEMBER MANAGEMENT"
+msgstr "USIMAMIZI WA WANACHAMA"
+
+msgid "Registered members"
+msgstr "Wanachama waliosajiliwa"
+
+msgid "Review registrations, approve members, and manage member details."
+msgstr "Kagua usajili, idhinisha wanachama na simamia maelezo yao."
+
+msgid "View all members"
+msgstr "Ona wanachama wote"
+
+msgid "Review pending registrations"
+msgstr "Kagua usajili unaosubiri"
+
+msgid "To review: open pending registrations, select the members, choose Approve selected pending registrations or Reject selected pending registrations, then click Go."
+msgstr "Kukagua: fungua usajili unaosubiri, chagua wanachama, chagua Idhinisha usajili uliochaguliwa au Kataa usajili uliochaguliwa, kisha ubofye Endelea."
+
+msgid "WEBSITE CONTENT"
+msgstr "MAUDHUI YA TOVUTI"
+
+msgid "Manage the website"
+msgstr "Simamia tovuti"
+
+msgid "Create announcements and add, edit, or remove staff profiles."
+msgstr "Unda matangazo na ongeza, hariri au ondoa wasifu wa wafanyakazi."
+
+msgid "Manage announcements"
+msgstr "Simamia matangazo"
+
+msgid "Manage staff"
+msgstr "Simamia wafanyakazi"
+
+msgid "Published announcements and active staff profiles appear on the public website."
+msgstr "Matangazo yaliyochapishwa na wasifu wa wafanyakazi wanaofanya kazi huonekana kwenye tovuti ya umma."
+
+msgid "JOIN OUR NETWORK"
+msgstr "JIUNGE NA MTANDAO WETU"
+
+msgid "Create an account"
+msgstr "Fungua akaunti"
+
+msgid "Your account will be available after an administrator approves your registration."
+msgstr "Akaunti yako itapatikana baada ya msimamizi kuidhinisha usajili wako."
+
+msgid "Your unique 10-digit member number will be assigned after approval."
+msgstr "Nambari yako ya kipekee ya mwanachama yenye tarakimu 10 itatolewa baada ya kuidhinishwa."
+
+msgid "Pending"
+msgstr "Inasubiri"
+
+msgid "MEMBER CARD"
+msgstr "KADI YA MWANACHAMA"
+
+msgid "National ID"
+msgstr "Kitambulisho cha Taifa"
+
+msgid "Member ID"
+msgstr "Kitambulisho cha mwanachama"
+
+msgid "Enter a 16-digit member ID."
+msgstr "Weka kitambulisho cha mwanachama chenye tarakimu 16."
+
+msgid "A member with this Member ID already exists."
+msgstr "Mwanachama mwenye kitambulisho hiki tayari yupo."
+
+msgid "Verified"
+msgstr "Imethibitishwa"
+
+msgid "Invalid"
+msgstr "Si sahihi"
+
+msgid "Checks the 16-digit format only."
+msgstr "Hukagua muundo wa tarakimu 16 pekee."
+
+msgid "Phone"
+msgstr "Simu"
+
+msgid "Your membership is waiting for administrator approval. This card will update when it is approved."
+msgstr "Usajili wako unasubiri idhini ya msimamizi. Kadi hii itasasishwa utakapoidhinishwa."
+
+msgid "Unable to check your status right now. Please refresh this page to try again."
+msgstr "Imeshindikana kuangalia hali yako kwa sasa. Onyesha upya ukurasa huu ujaribu tena."
+
+msgid "Approved"
+msgstr "Imeidhinishwa"
+
+msgid "Your membership is approved. You can download your member card."
+msgstr "Usajili wako umeidhinishwa. Unaweza kupakua kadi yako ya uanachama."
+
+msgid "Member number"
+msgstr "Nambari ya mwanachama"
+
+msgid "Position"
+msgstr "Cheo"
+
+msgid "An approval notification was sent to"
+msgstr "Arifa ya idhini imetumwa kwa"
+
+msgid "Your approval email could not be sent. Please contact the organization."
+msgstr "Barua pepe ya idhini haikuweza kutumwa. Tafadhali wasiliana na shirika."
+
+msgid "Download card image"
+msgstr "Pakua picha ya kadi"
+
+msgid "Rejected"
+msgstr "Imekataliwa"
+
+msgid "MEMBER REGISTRATION"
+msgstr "USAJILI WA MWANACHAMA"
+
+msgid "Your registration was not approved. Please contact the organization for more information."
+msgstr "Usajili wako haukuidhinishwa. Wasiliana na shirika kwa maelezo zaidi."
+
+msgid "Password requirements"
+msgstr "Masharti ya nenosiri"
+
+msgid "Must not be too similar to your username or email"
+msgstr "Lisiwe sawa sana na jina lako la mtumiaji au barua pepe"
+
+msgid "At least 8 characters"
+msgstr "Angalau herufi 8"
+
+msgid "Must not be a commonly used password"
+msgstr "Lisiwe nenosiri linalotumiwa sana"
+
+msgid "Must not be entirely numeric"
+msgstr "Lisiwe na nambari pekee"
+
+msgid "Password matched"
+msgstr "Nenosiri limelingana"
+
+msgid "Password doesn’t match"
+msgstr "Nenosiri halilingani"
+
+msgid "Submit registration"
+msgstr "Tuma usajili"
+
+msgid "MEMBER ACCESS"
+msgstr "INGIA KAMA MWANACHAMA"
+
+msgid "Sign in with your approved account."
+msgstr "Ingia kwa kutumia akaunti iliyoidhinishwa."
+
+msgid "Sign in"
+msgstr "Ingia"
+
+msgid "Country calling code"
+msgstr "Msimbo wa kupiga simu wa nchi"
+
+msgid "Country"
+msgstr "Nchi"
+
+msgid "country"
+msgstr "nchi"
+
+msgid "Province"
+msgstr "Mkoa"
+
+msgid "province"
+msgstr "mkoa"
+
+msgid "District"
+msgstr "Wilaya"
+
+msgid "district"
+msgstr "wilaya"
+
+msgid "Sector"
+msgstr "Sekta"
+
+msgid "sector"
+msgstr "sekta"
+
+msgid "Cell"
+msgstr "Seli"
+
+msgid "cell"
+msgstr "seli"
+
+msgid "Village"
+msgstr "Kijiji"
+
+msgid "village"
+msgstr "kijiji"
+
+msgid "Address"
+msgstr "Anwani"
+
+msgid "Select a country"
+msgstr "Chagua nchi"
+
+msgid "Select a province"
+msgstr "Chagua mkoa"
+
+msgid "Select a district"
+msgstr "Chagua wilaya"
+
+msgid "Select a sector"
+msgstr "Chagua sekta"
+
+msgid "Select a cell"
+msgstr "Chagua seli"
+
+msgid "Select a village"
+msgstr "Chagua kijiji"
+
+msgid "Address choices could not be loaded. Refresh the page and try again."
+msgstr "Imeshindikana kupakia chaguo za anwani. Onyesha upya ukurasa ujaribu tena."
+
+msgid "e.g. 0788 123 456"
+msgstr "mfano: 0788 123 456"
+
+msgid "Enter the number without the country code."
+msgstr "Weka nambari bila msimbo wa nchi."
+
+msgid "An account with this email already exists."
+msgstr "Akaunti yenye barua pepe hii tayari ipo."
+
+msgid "An account with this ID number already exists."
+msgstr "Akaunti yenye nambari hii ya kitambulisho tayari ipo."
+
+msgid "Enter a valid phone number for the selected country."
+msgstr "Weka nambari sahihi ya simu ya nchi uliyochagua."
+
+msgid "The two password fields did not match."
+msgstr "Manenosiri uliyoingiza hayalingani."
+
+msgid "First name"
+msgstr "Jina la kwanza"
+
+msgid "Last name"
+msgstr "Jina la ukoo"
+
+msgid "Photo"
+msgstr "Picha"
+
+msgid "Approve selected pending registrations"
+msgstr "Idhinisha usajili uliochaguliwa"
+
+msgid "Reject selected pending registrations"
+msgstr "Kataa usajili uliochaguliwa"
+
+msgid "%(count)s registration(s) approved."
+msgstr "Usajili %(count)s umeidhinishwa."
+
+msgid "Approval email could not be sent to: %(emails)s"
+msgstr "Barua pepe ya idhini haikuweza kutumwa kwa: %(emails)s"
+
+msgid "Member %(number)s has no email address."
+msgstr "Mwanachama %(number)s hana anwani ya barua pepe."
+
+msgid "Your KAVY membership is approved"
+msgstr "Uanachama wako wa KAVY umeidhinishwa"
+
+msgid ""
+"Hello %(name)s,\n"
+"\n"
+"Your KAVY membership registration has been approved.\n"
+"Your member number is %(number)s.\n"
+"\n"
+"You can now sign in and download your member card."
+msgstr ""
+"Habari %(name)s,\n"
+"\n"
+"Usajili wako wa uanachama wa KAVY umeidhinishwa.\n"
+"Nambari yako ya mwanachama ni %(number)s.\n"
+"\n"
+"Sasa unaweza kuingia na kupakua kadi yako ya mwanachama."
+
+msgid "Enter a 10-digit member number starting with 2026."
+msgstr "Weka nambari ya mwanachama yenye tarakimu 10 inayoanza na 2026."
+
+msgid "%(count)s registration(s) rejected."
+msgstr "Usajili %(count)s umekataliwa."
+
+msgid "registration status"
+msgstr "hali ya usajili"
+
+msgid "Pending approval"
+msgstr "Unasubiri idhini"
+
+msgid "Member"
+msgstr "Mwanachama"
+
+msgid "No photo"
+msgstr "Hakuna picha"
+
+msgid "Status"
+msgstr "Hali"
+
+msgid "Admin / system account"
+msgstr "Akaunti ya msimamizi / mfumo"
+
+msgid "KAVY Admin"
+msgstr "Msimamizi wa KAVY"
+
+msgid "KAVY Administration"
+msgstr "Usimamizi wa KAVY"
+
+msgid "Manage website content and registrations"
+msgstr "Simamia maudhui ya tovuti na usajili"
+
+msgid "Publish selected announcements"
+msgstr "Chapisha matangazo yaliyochaguliwa"
+
+msgid "Unpublish selected announcements"
+msgstr "Ondoa uchapishaji wa matangazo yaliyochaguliwa"
+
+msgid "Apply useful agricultural technology and improve how we produce."
+msgstr "Tumia teknolojia muhimu ya kilimo na kuboresha uzalishaji wetu."
+
+msgid "Ascension Island"
+msgstr "Kisiwa cha Ascension"
+
+msgid "Tristan da Cunha"
+msgstr "Tristan da Cunha"
+
+msgid "Kosovo"
+msgstr "Kosovo"
+
+msgid "title"
+msgstr "kichwa"
+
+msgid "message"
+msgstr "ujumbe"
+
+msgid "publish date"
+msgstr "tarehe ya kuchapisha"
+
+msgid "published"
+msgstr "imechapishwa"
+
+msgid "Only published announcements are visible to website visitors."
+msgstr "Matangazo yaliyochapishwa pekee ndiyo yanaonekana kwa wageni wa tovuti."
+
+msgid "created"
+msgstr "imeundwa"
+
+msgid "updated"
+msgstr "imesasishwa"
+
+msgid "announcement"
+msgstr "tangazo"
+
+msgid "announcements"
+msgstr "matangazo"
+
+msgid "Rwanda National ID number"
+msgstr "Nambari ya Kitambulisho cha Taifa cha Rwanda"
+
+msgid "Enter the 16 digits from your Rwanda National ID."
+msgstr "Weka tarakimu 16 kutoka kwenye Kitambulisho chako cha Taifa cha Rwanda."
+
+msgid "phone number"
+msgstr "nambari ya simu"
+
+msgid "Enter 8 to 15 digits, optionally prefixed with +."
+msgstr "Weka tarakimu 8 hadi 15, unaweza kuweka + mwanzoni."
+
+msgid "photo"
+msgstr "picha"
+
+msgid "registered"
+msgstr "imesajiliwa"
+
+msgid "registered member"
+msgstr "mwanachama aliyesajiliwa"
+
+msgid "registered members"
+msgstr "wanachama waliosajiliwa"
+
+msgid "name"
+msgstr "jina"
+
+msgid "position"
+msgstr "nafasi"
+
+msgid "email"
+msgstr "barua pepe"
+
+msgid "WhatsApp number"
+msgstr "nambari ya WhatsApp"
+
+msgid "Enter 8 to 15 digits, including the country code."
+msgstr "Weka tarakimu 8 hadi 15, pamoja na msimbo wa nchi."
+
+msgid "Use digits only and include the country code."
+msgstr "Tumia tarakimu pekee na ujumuishe msimbo wa nchi."
+
+msgid "display order"
+msgstr "mpangilio wa kuonyesha"
+
+msgid "show on website"
+msgstr "onyesha kwenye tovuti"
+
+msgid "staff member"
+msgstr "mfanyakazi"
+
+msgid "staff members"
+msgstr "wafanyakazi"
+
+msgid "KAVY Approved Member Card"
+msgstr "Kadi ya Mwanachama wa KAVY Iliyoidhinishwa"
+
+msgid "APPROVED MEMBER"
+msgstr "MWANACHAMA ALIYEIDHINISHWA"
+
+msgid "Change password"
+msgstr "Badilisha nenosiri"
+
+msgid "Password"
+msgstr "Nenosiri"
+
+msgid "Password confirmation"
+msgstr "Thibitisha nenosiri"
+
+msgid "Phone number"
+msgstr "Nambari ya simu"
+
+msgid "Card language"
+msgstr "Lugha ya kadi"
+
+msgid "Names"
+msgstr "Majina"
+
+msgid "Sex"
+msgstr "Jinsia"
+
+msgid "Birth date"
+msgstr "Tarehe ya kuzaliwa"
+
+msgid "Female"
+msgstr "Mwanamke"
+
+msgid "Male"
+msgstr "Mwanaume"

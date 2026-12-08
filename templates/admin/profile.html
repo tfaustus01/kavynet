@@ -1,0 +1,27 @@
+{% extends "admin/base_site.html" %}
+{% load i18n %}
+
+{% block content %}
+<div id="content-main" class="admin-profile-page">
+    <h1>{{ title }}</h1>
+    <p>{% translate "Upload a profile photo for your administrator account." %}</p>
+    <form method="post" enctype="multipart/form-data" class="admin-profile-form">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+        <div class="form-row">
+            <label for="{{ form.photo.id_for_label }}">{{ form.photo.label }}</label>
+            {% if profile.photo %}
+                <img class="admin-profile-preview" src="{{ profile.photo.url }}" alt="{% translate 'Current profile photo' %}">
+            {% endif %}
+            {{ form.photo }}
+            {% for error in form.photo.errors %}<p class="errornote">{{ error }}</p>{% endfor %}
+            <p class="help">{% translate "Choose a JPG, PNG, or other supported image file." %}</p>
+        </div>
+        <div class="submit-row">
+            <button type="submit" class="default">{% translate "Save profile photo" %}</button>
+            <a class="button" href="{% url 'admin:index' %}">{% translate "Back to dashboard" %}</a>
+            <a class="button" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

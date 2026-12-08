@@ -1,0 +1,31 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Announcements" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section announcements-page">
+    <div class="section-heading">
+        <span class="section-label">{% translate "NEWS AND UPDATES" %}</span>
+        <h1>{% translate "Announcements" %}</h1>
+        <p>{% translate "Updates from the Board for our members and community." %}</p>
+    </div>
+
+    {% if announcements %}
+        <div class="announcement-list">
+            {% for announcement in announcements %}
+                <article class="announcement-card">
+                    <div class="announcement-meta">
+                        <span>{% translate "Published on" %}</span>
+                        <time datetime="{{ announcement.published_at|date:'c' }}">{{ announcement.published_at|date:"F j, Y" }}</time>
+                    </div>
+                    <h2>{{ announcement.title }}</h2>
+                    <div class="announcement-message">{{ announcement.message|linebreaks }}</div>
+                </article>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="announcements-empty">{% translate "There are no announcements at this time." %}</p>
+    {% endif %}
+</section>
+{% endblock %}

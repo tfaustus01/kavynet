@@ -1,0 +1,61 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Meet Our Staff" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section staff-page">
+    <div class="section-heading">
+        <span class="section-label">{% translate "OUR STAFF" %}</span>
+        <h1>{% translate "Meet Our Staff" %}</h1>
+        <p>{% translate "Get to know the people working with our network." %}</p>
+    </div>
+
+    {% if staff_members %}
+        <div class="staff-grid">
+            {% for member in staff_members %}
+                <article class="staff-card">
+                    {% if member.photo %}
+                        <img class="staff-photo" src="{{ member.photo.url }}" alt="{{ member.name }}">
+                    {% else %}
+                        <div class="staff-photo-placeholder" aria-label="{% translate 'Staff photo will be added soon.' %}">
+                            <span aria-hidden="true">{{ member.name|slice:":1" }}</span>
+                            <span>{% translate "Staff photo will be added soon." %}</span>
+                        </div>
+                    {% endif %}
+                    <div class="staff-card-content">
+                        <h2>{{ member.name }}</h2>
+                        <p class="staff-position">{{ member.position }}</p>
+                        <div class="staff-contact-list">
+                            {% if member.email %}
+                                <a class="staff-contact-link" href="mailto:{{ member.email }}">
+                                    <span>{% translate "Email" %}</span>
+                                    <span>{{ member.email }}</span>
+                                </a>
+                            {% else %}
+                                <div class="staff-contact-link">
+                                    <span>{% translate "Email" %}</span>
+                                    <span>{% translate "Email will be added soon." %}</span>
+                                </div>
+                            {% endif %}
+                            {% if member.whatsapp_number %}
+                                <a class="staff-contact-link" href="https://wa.me/{{ member.whatsapp_number }}" target="_blank" rel="noopener noreferrer">
+                                    <span>{% translate "WhatsApp" %}</span>
+                                    <span>+{{ member.whatsapp_number }}</span>
+                                </a>
+                            {% else %}
+                                <div class="staff-contact-link">
+                                    <span>{% translate "WhatsApp" %}</span>
+                                    <span>{% translate "WhatsApp details will be added soon." %}</span>
+                                </div>
+                            {% endif %}
+                        </div>
+                    </div>
+                </article>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="staff-empty">{% translate "Staff profiles will be added soon." %}</p>
+    {% endif %}
+</section>
+{% endblock %}

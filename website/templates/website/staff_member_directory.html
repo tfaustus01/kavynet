@@ -1,0 +1,44 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Member Directory" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page staff-portal">
+    <div class="section-heading">
+        <span class="section-label">{% translate "SECRETARY" %}</span>
+        <h1>{% translate "Member Directory" %}</h1>
+        <p>{% translate "All member registrations and their current status." %}</p>
+        <a class="account-submit staff-portal-link" href="{% url 'staff_dashboard' %}">{% translate "Back to Staff Dashboard" %}</a>
+        <a class="account-submit staff-portal-link" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+    </div>
+    <div class="staff-table-wrap">
+        <table class="staff-data-table">
+            <thead>
+                <tr>
+                    <th>{% translate "Name" %}</th>
+                    <th>{% translate "Email" %}</th>
+                    <th>{% translate "Position" %}</th>
+                    <th>{% translate "Member number" %}</th>
+                    <th>{% translate "District" %}</th>
+                    <th>{% translate "Status" %}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for profile in members %}
+                    <tr>
+                        <td>{{ profile.user.get_full_name|default:profile.user.email }}</td>
+                        <td>{{ profile.user.email }}</td>
+                        <td>{{ profile.company_position|default:"—" }}</td>
+                        <td>{{ profile.member_id|default:"—" }}</td>
+                        <td>{{ profile.district|default:"—" }}</td>
+                        <td>{{ profile.get_registration_status_display }}</td>
+                    </tr>
+                {% empty %}
+                    <tr><td colspan="6">{% translate "No registrations found." %}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}

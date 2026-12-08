@@ -1,0 +1,54 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Financial Reports" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page staff-portal">
+    <div class="section-heading">
+        <span class="section-label">{% translate "STAFF FINANCE" %}</span>
+        <h1>{% translate "Financial Reports" %}</h1>
+        <p>{% translate "Recorded company income and expenses, in Rwandan francs (RWF)." %}</p>
+        <a class="account-submit staff-portal-link" href="{% url 'staff_dashboard' %}">{% translate "Back to Staff Dashboard" %}</a>
+        <a class="account-submit staff-portal-link" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+    </div>
+    <div class="staff-metrics">
+        <div><span>{% translate "Income (RWF)" %}</span><strong>{{ summary.income|floatformat:0 }}</strong></div>
+        <div><span>{% translate "Expenses (RWF)" %}</span><strong>{{ summary.expenses|floatformat:0 }}</strong></div>
+        <div><span>{% translate "Net (RWF)" %}</span><strong>{{ summary.net|floatformat:0 }}</strong></div>
+    </div>
+    {% if can_manage_records %}
+        <a class="account-submit staff-portal-link" href="{% url 'admin:website_financialrecord_add' %}">{% translate "Record income or expense" %}</a>
+    {% endif %}
+    {% if can_view_records %}
+        <div class="staff-table-wrap">
+            <table class="staff-data-table">
+                <thead>
+                    <tr>
+                        <th>{% translate "Date" %}</th>
+                        <th>{% translate "Type" %}</th>
+                        <th>{% translate "Category" %}</th>
+                        <th>{% translate "Amount (RWF)" %}</th>
+                        <th>{% translate "Description" %}</th>
+                        <th>{% translate "Recorded by" %}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for record in records %}
+                        <tr>
+                            <td>{{ record.date|date:"d/m/Y" }}</td>
+                            <td>{{ record.get_record_type_display }}</td>
+                            <td>{{ record.category }}</td>
+                            <td>{{ record.amount|floatformat:0 }}</td>
+                            <td>{{ record.description|default:"—" }}</td>
+                            <td>{{ record.created_by.get_full_name|default:record.created_by.email|default:"—" }}</td>
+                        </tr>
+                    {% empty %}
+                        <tr><td colspan="6">{% translate "No financial records have been entered yet." %}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% endif %}
+</section>
+{% endblock %}

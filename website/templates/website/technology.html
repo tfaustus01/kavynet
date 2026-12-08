@@ -1,0 +1,17 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Technology" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="technology technology-page">
+    <div class="technology-content">
+        <span class="section-label">{% translate "AGRICULTURE MEETS TECHNOLOGY" %}</span>
+        <h2>{% translate "Innovating Agriculture Through Technology" %}</h2>
+        <p>
+            {% blocktranslate %}We aim to integrate smart irrigation, agricultural drones and modern farming methods to improve productivity, manage resources and support sustainable agriculture.{% endblocktranslate %}
+        </p>
+        <a href="{% url 'contact' %}" class="yellow-btn">{% translate "Work With Us" %}</a>
+    </div>
+</section>
+{% endblock %}

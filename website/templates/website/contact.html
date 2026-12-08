@@ -1,0 +1,17 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Contact Us" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="contact-section">
+    <span class="section-label">{% translate "CONTACT US" %}</span>
+    <h2>{% translate "Let's Grow Together" %}</h2>
+    <p>{% translate "Partner with us to build a productive and sustainable agricultural future." %}</p>
+    <div class="contact-details">
+        <p><strong>{% translate "Location:" %}</strong> Rebero, Muganza, Gatore, Kirehe, Rwanda</p>
+        <p><strong>{% translate "Phone:" %}</strong> 0791259850</p>
+    </div>
+    <a href="tel:0791259850" class="primary-btn">{% translate "Call Our Company" %}</a>
+</section>
+{% endblock %}

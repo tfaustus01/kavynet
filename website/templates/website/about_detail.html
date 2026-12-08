@@ -1,0 +1,27 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{{ section.title }} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section about-detail-page">
+    <div class="about-detail-container">
+        <a class="about-back-link" href="{% url 'about' %}">{% translate "Back to Company Overview" %}</a>
+        <span class="section-label">{{ section.eyebrow }}</span>
+        <h1>{{ section.heading }}</h1>
+        {% if section.body %}
+            <p class="about-detail-intro">{{ section.body }}</p>
+        {% endif %}
+        {% if section.items %}
+            <div class="about-detail-cards">
+                {% for item in section.items %}
+                    <article>
+                        <h2>{{ item.title }}</h2>
+                        <p>{{ item.text }}</p>
+                    </article>
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

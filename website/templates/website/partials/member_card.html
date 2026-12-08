@@ -1,0 +1,56 @@
+{% load static %}
+<div class="member-card">
+    <header class="member-card-header">
+        <img class="member-card-logo" src="{% static 'website/images/kavy-logo.jpg' %}" alt="">
+        <div class="member-card-brand">
+            <strong>KIREHE AGRI VALUE</strong>
+            <span>YOUTH NETWORK LTD</span>
+            <small>MEMBER CARD</small>
+        </div>
+    </header>
+    <div class="member-card-body">
+        {% if member.member_profile.photo %}
+            <img class="member-card-photo" src="{{ member.member_profile.photo.url }}" alt="{{ member.get_full_name }}">
+        {% else %}
+            <div class="member-card-photo-placeholder" aria-hidden="true">{{ member.first_name|slice:":1" }}</div>
+        {% endif %}
+        <div class="member-card-details">
+            <div class="member-card-field member-card-name">
+                <strong>Names / Amazina</strong>
+                <span>{{ member.get_full_name|default:"—" }}</span>
+            </div>
+            <div class="member-card-field">
+                <strong>Sex / Igitsina</strong>
+                <span>{{ member.member_profile.get_sex_display|default:"—" }}</span>
+            </div>
+            <div class="member-card-field">
+                <strong>Birth date</strong>
+                <span>{{ member.member_profile.date_of_birth|date:"d/m/Y"|default:"—" }}</span>
+            </div>
+            <div class="member-card-field">
+                <strong>District</strong>
+                <span>{{ member.member_profile.district|default:"—" }}</span>
+            </div>
+            <div class="member-card-field">
+                <strong>Sector</strong>
+                <span>{{ member.member_profile.sector|default:"—" }}</span>
+            </div>
+            <div class="member-card-field">
+                <strong>Cell</strong>
+                <span>{{ member.member_profile.cell|default:"—" }}</span>
+            </div>
+            <div class="member-card-field">
+                <strong>Village</strong>
+                <span>{{ member.member_profile.village|default:"—" }}</span>
+            </div>
+            <div class="member-card-field member-card-number">
+                <strong>Member No.</strong>
+                <span>{{ member.member_profile.member_id|default:"—" }}</span>
+            </div>
+            <div class="member-card-field member-card-position">
+                <strong>Position</strong>
+                <span>{{ member.member_profile.company_position|default:"—" }}</span>
+            </div>
+        </div>
+    </div>
+</div>

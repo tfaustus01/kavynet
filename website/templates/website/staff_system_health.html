@@ -1,0 +1,36 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "System Health" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page staff-portal">
+    <div class="section-heading">
+        <span class="section-label">{% translate "IT TECHNICIAN" %}</span>
+        <h1>{% translate "System and Website Health" %}</h1>
+        <p>{% translate "Operational checks for the website application." %}</p>
+        <a class="account-submit staff-portal-link" href="{% url 'staff_dashboard' %}">{% translate "Back to Staff Dashboard" %}</a>
+        <a class="account-submit staff-portal-link" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+    </div>
+    <div class="staff-metrics">
+        <div>
+            <span>{% translate "Database connection" %}</span>
+            <strong>{% if database_ok %}{% translate "Operational" %}{% else %}{% translate "Unavailable" %}{% endif %}</strong>
+        </div>
+        <div>
+            <span>{% translate "Member profiles" %}</span>
+            <strong>{{ member_count|default_if_none:"—" }}</strong>
+        </div>
+        <div>
+            <span>{% translate "Announcements" %}</span>
+            <strong>{{ announcement_count|default_if_none:"—" }}</strong>
+        </div>
+    </div>
+    <section class="staff-portal-card">
+        <h2>{% translate "Website content" %}</h2>
+        <p>{% translate "Use these tools to update announcements and public staff profiles. User accounts and staff roles remain restricted to administrators." %}</p>
+        <a class="account-submit staff-portal-link" href="{% url 'admin:website_announcement_changelist' %}">{% translate "Manage announcements" %}</a>
+        <a class="account-submit staff-portal-link" href="{% url 'admin:website_staffmember_changelist' %}">{% translate "Manage staff profiles" %}</a>
+    </section>
+</section>
+{% endblock %}

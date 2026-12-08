@@ -1,0 +1,40 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Our Activities" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section activities">
+    <div class="section-heading">
+        <span class="section-label">{% translate "WHAT WE DO" %}</span>
+        <h2>{% translate "Our Main Activities" %}</h2>
+        <p>{% translate "Our 2027–2029 business plan focuses on four connected areas of agricultural production and technology." %}</p>
+    </div>
+    <div class="activity-grid">
+        <article class="activity-card">
+            <div class="activity-number" aria-hidden="true">01</div>
+            <h3>{% translate "Crop Production" %}</h3>
+            <p>{% translate "Producing vegetables, maize, beans and other legumes, chili, fruits, and seedlings for local markets." %}</p>
+        </article>
+        <article class="activity-card">
+            <div class="activity-number" aria-hidden="true">02</div>
+            <h3>{% translate "Poultry Farming" %}</h3>
+            <p>{% translate "Developing egg and broiler production, starting with 1,000 birds and planning to grow toward 3,000." %}</p>
+        </article>
+        <article class="activity-card">
+            <div class="activity-number" aria-hidden="true">03</div>
+            <h3>{% translate "Smart Irrigation" %}</h3>
+            <p>{% translate "Applying irrigation systems and soil sensors to manage water efficiently and support reliable crop production." %}</p>
+        </article>
+        <article class="activity-card">
+            <div class="activity-number" aria-hidden="true">04</div>
+            <h3>{% translate "Agricultural Drones" %}</h3>
+            <p>{% translate "Using agricultural drone technology and services to support farm operations and modern production." %}</p>
+        </article>
+    </div>
+    <aside class="activity-market">
+        <h3>{% translate "Serving local food markets" %}</h3>
+        <p>{% translate "Our planned customers include households, schools, hospitals, shops, hotels and restaurants, and food-processing businesses." %}</p>
+    </aside>
+</section>
+{% endblock %}

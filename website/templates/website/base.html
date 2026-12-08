@@ -1,0 +1,98 @@
+{% load i18n static %}
+<!DOCTYPE html>
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Kirehe Agri Value Youth Network Ltd{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'website/css/style.css' %}?v=18">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="navbar">
+    <div class="navbar-top-row">
+        <a href="{% url 'home' %}" class="brand">
+            <img class="brand-logo" src="{% static 'website/images/kavy-logo.jpg' %}" alt="{% translate 'Kirehe Agri Value Youth Network Ltd logo' %}">
+            <div class="brand-name">
+                <strong>KIREHE AGRI VALUE</strong>
+                <span>YOUTH NETWORK LTD</span>
+            </div>
+        </a>
+        <form class="language-form nav-language-form" action="{% url 'set_language' %}" method="post">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            <svg class="language-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+                <path d="M3.5 9h17M3.5 15h17"></path>
+            </svg>
+            <select id="language-select" name="language" aria-label="{% translate 'Change language' %}" onchange="this.form.submit()">
+                <option value="en" {% if LANGUAGE_CODE == 'en' %}selected{% endif %}>English</option>
+                <option value="rw" {% if LANGUAGE_CODE == 'rw' %}selected{% endif %}>Kinyarwanda</option>
+                <option value="fr" {% if LANGUAGE_CODE == 'fr' %}selected{% endif %}>Français</option>
+                <option value="sw" {% if LANGUAGE_CODE == 'sw' %}selected{% endif %}>Kiswahili</option>
+            </select>
+        </form>
+        <button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-controls="site-navigation" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+            <span>{% translate "Menu" %}</span>
+        </button>
+    </div>
+    <nav id="site-navigation" class="nav-links" aria-label="{% translate 'Main navigation' %}">
+        <a class="nav-item nav-home" href="{% url 'home' %}">{% translate "Home" %}</a>
+        <details class="nav-dropdown nav-about">
+            <summary>{% translate "About Us" %}</summary>
+            <div class="dropdown-menu">
+                <a href="{% url 'about' %}">{% translate "Company Overview" %}</a>
+                <a href="{% url 'about_section' section_slug='our-story' %}">{% translate "Our Story" %}</a>
+                <a href="{% url 'about_section' section_slug='vision-mission' %}">{% translate "Vision & Mission" %}</a>
+                <a href="{% url 'about_section' section_slug='our-values' %}">{% translate "Our Values" %}</a>
+                <a href="{% url 'about_section' section_slug='our-team' %}">{% translate "Our Team" %}</a>
+                <a href="{% url 'about_section' section_slug='offices' %}">{% translate "Offices" %}</a>
+                <a href="{% url 'about_section' section_slug='policies-guidelines' %}">{% translate "Policies and Guidelines" %}</a>
+                <a href="{% url 'contact' %}">{% translate "Contact Us" %}</a>
+            </div>
+        </details>
+        <a class="nav-item nav-activities" href="{% url 'activities' %}">{% translate "Our Activities" %}</a>
+        <a class="nav-item nav-technology" href="{% url 'technology' %}">{% translate "Our Technology" %}</a>
+        <a class="nav-item nav-impact" href="{% url 'impact' %}">{% translate "Our Impact" %}</a>
+        <a class="nav-item nav-announcements" href="{% url 'announcements' %}">{% translate "News & Announcements" %}</a>
+        <a class="nav-item nav-staff" href="{% url 'staff' %}">{% translate "Meet Our Staff" %}</a>
+        {% if user.is_staff %}
+            <a class="nav-item nav-account-link" href="{% url 'member_chat' %}">{% translate "Messages" %}</a>
+            <a class="nav-item nav-account-link" href="{% url 'staff_dashboard' %}">{% translate "Staff Dashboard" %}</a>
+            <a class="nav-item nav-account-link" href="{% url 'admin:index' %}">{% translate "Admin Panel" %}</a>
+        {% elif not user.is_authenticated %}
+            <a class="nav-item nav-account-link" href="{% url 'staff_login' %}">{% translate "Staff Login" %}</a>
+        {% endif %}
+        {% if user.is_authenticated and not user.is_staff %}
+            <a class="nav-item nav-account-link" href="{% url 'member_chat' %}">{% translate "Messages" %}</a>
+            <a class="nav-item nav-account-link" href="{% url 'register' %}">{% translate "My Member Card" %}</a>
+        {% endif %}
+        {% if not user.is_authenticated %}
+            <a class="nav-item nav-account-link" href="{% url 'login' %}">{% translate "User Login" %}</a>
+            <a class="nav-item nav-account-link" href="{% url 'register' %}">{% translate "Register" %}</a>
+        {% else %}
+            <form class="nav-logout-form" action="{% url 'logout' %}" method="post">
+                {% csrf_token %}
+                <button class="nav-account-button" type="submit">{% translate "Log out" %}</button>
+            </form>
+        {% endif %}
+    </nav>
+</header>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="footer">
+    <h3>KIREHE AGRI VALUE YOUTH NETWORK Ltd</h3>
+    <p>{% translate "Agriculture • Youth Empowerment • Innovation" %}</p>
+    <p>{% translate "© 2026 Kirehe Agri Value Youth Network Ltd. All rights reserved." %}</p>
+</footer>
+<script src="{% static 'website/js/mobile-nav.js' %}?v=1" defer></script>
+</body>
+</html>

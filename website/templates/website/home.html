@@ -1,0 +1,13 @@
+{% extends 'website/base.html' %}
+{% load i18n static %}
+
+{% block content %}
+<section class="home-video" aria-label="{% translate 'Homepage animation' %}">
+    <img class="home-video-animation" src="{% static 'website/images/agriculture-tech-animation.svg' %}" alt="{% translate 'Animated maize field beside a lake, with an agricultural drone collecting water and irrigating crops' %}">
+    <div class="home-video-credit" aria-label="{% translate 'KAVYNET IT developer' %}">
+        <strong class="home-video-brand">KAVYNET IT</strong>
+        <span>{% translate 'DEVELOPER' %}</span>
+        <strong>TWAGIRIMANA FAUSTIN</strong>
+    </div>
+</section>
+{% endblock %}

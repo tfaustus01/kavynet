@@ -1,0 +1,79 @@
+{% extends "admin/base.html" %}
+{% load admin_dashboard i18n static %}
+
+{% block title %}{% if subtitle %}{{ subtitle }} | {% endif %}{{ title }} | {{ site_title }}{% endblock %}
+
+{% block extrastyle %}
+    {{ block.super }}
+    <link rel="stylesheet" href="{% static 'website/css/admin.css' %}?v=4">
+{% endblock %}
+
+{% block branding %}
+<div id="site-name">
+    <a href="{% url 'admin:index' %}">{{ site_header }}</a>
+</div>
+<div class="admin-brand-caption">{% translate "Website content, staff, and member registrations" %}</div>
+<form class="admin-language-form" action="{% url 'set_language' %}" method="post">
+    {% csrf_token %}
+    <input type="hidden" name="next" value="{{ request.get_full_path }}">
+    <label class="visually-hidden" for="admin-language-select">{% translate "Language" %}</label>
+    <select id="admin-language-select" name="language" aria-label="{% translate 'Language' %}" onchange="this.form.submit()">
+        <option value="en" {% if LANGUAGE_CODE == 'en' %}selected{% endif %}>English</option>
+        <option value="rw" {% if LANGUAGE_CODE == 'rw' %}selected{% endif %}>Kinyarwanda</option>
+        <option value="fr" {% if LANGUAGE_CODE == 'fr' %}selected{% endif %}>Français</option>
+        <option value="sw" {% if LANGUAGE_CODE == 'sw' %}selected{% endif %}>Kiswahili</option>
+    </select>
+</form>
+{% endblock %}
+
+{% block userlinks %}
+    {% admin_profile_photo_url user as profile_photo_url %}
+    <details class="admin-profile-menu">
+        <summary aria-label="{% translate 'Admin profile menu' %}">
+            {% if profile_photo_url %}
+                <img class="admin-profile-avatar" src="{{ profile_photo_url }}" alt="">
+            {% else %}
+                <span class="admin-profile-avatar is-placeholder">{{ user.get_short_name|default:user.get_username|first|upper }}</span>
+            {% endif %}
+            <span class="admin-profile-name">{% firstof user.get_short_name user.get_username %}</span>
+            <span class="admin-profile-caret" aria-hidden="true">▾</span>
+        </summary>
+        <div class="admin-profile-dropdown">
+            <a href="{% url 'member_chat' %}">{% translate "Messages" %}</a>
+            <a href="{% url 'admin_profile' %}">{% translate "Admin profile" %}</a>
+            {% if user.has_usable_password %}
+                <a href="{% url 'admin:password_change' %}">{% translate "Change password" %}</a>
+            {% endif %}
+            <form id="logout-form" method="post" action="{% url 'admin:logout' %}">
+                {% csrf_token %}
+                <button type="submit">{% translate "Log out" %}</button>
+            </form>
+        </div>
+    </details>
+{% endblock %}
+
+{% block welcome-msg %}{% endblock %}
+
+{% block nav-global %}
+    {% if has_permission %}
+        <nav class="admin-global-nav" aria-label="{% translate 'Admin navigation' %}">
+            <a class="admin-back-home" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+            <a href="{% url 'admin:index' %}">{% translate "Dashboard" %}</a>
+            <a href="{% url 'member_chat' %}">{% translate "Messages" %}</a>
+            <a href="{% url 'staff_dashboard' %}">{% translate "Staff Dashboard" %}</a>
+            {% if user.is_superuser or perms.auth.view_user %}
+                <a href="{% url 'admin:auth_user_changelist' %}">{% translate "All members" %}</a>
+                <a href="{% url 'admin:auth_user_changelist' %}?registration_status=pending">{% translate "Pending registrations" %}</a>
+            {% endif %}
+            {% if perms.website.view_financialrecord %}
+                <a href="{% url 'admin:website_financialrecord_changelist' %}">{% translate "Financial records" %}</a>
+            {% endif %}
+            {% if perms.website.view_announcement %}
+                <a href="{% url 'admin:website_announcement_changelist' %}">{% translate "Announcements" %}</a>
+            {% endif %}
+            {% if perms.website.view_staffmember %}
+                <a href="{% url 'admin:website_staffmember_changelist' %}">{% translate "Staff" %}</a>
+            {% endif %}
+        </nav>
+    {% endif %}
+{% endblock %}

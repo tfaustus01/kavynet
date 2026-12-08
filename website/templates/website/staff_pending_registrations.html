@@ -1,0 +1,60 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Pending Registrations" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page staff-portal">
+    <div class="section-heading">
+        <span class="section-label">{% translate "EXECUTIVE REVIEW" %}</span>
+        <h1>{% translate "Pending Registrations" %}</h1>
+        <p>{% translate "Pending member applications awaiting an administrator decision." %}</p>
+        <a class="account-submit staff-portal-link" href="{% url 'staff_dashboard' %}">{% translate "Back to Staff Dashboard" %}</a>
+        <a class="account-submit staff-portal-link" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+    </div>
+    {% if messages %}
+        <ul class="staff-messages" aria-live="polite">
+            {% for message in messages %}
+                <li class="{{ message.tags }}">{{ message }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+    <div class="staff-table-wrap">
+        <table class="staff-data-table">
+            <thead>
+                <tr>
+                    <th>{% translate "Name" %}</th>
+                    <th>{% translate "Email" %}</th>
+                    <th>{% translate "Position" %}</th>
+                    <th>{% translate "District" %}</th>
+                    <th>{% translate "Date registered" %}</th>
+                    <th>{% translate "Actions" %}</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for profile in members %}
+                    <tr>
+                        <td>{{ profile.user.get_full_name|default:profile.user.email }}</td>
+                        <td>{{ profile.user.email }}</td>
+                        <td>{{ profile.company_position|default:"—" }}</td>
+                        <td>{{ profile.district|default:"—" }}</td>
+                        <td>{{ profile.created_at|date:"d/m/Y" }}</td>
+                        <td class="staff-row-actions">
+                            <form method="post" action="{% url 'staff_registration_decision' profile.user_id 'approve' %}">
+                                {% csrf_token %}
+                                <button class="staff-action-button" type="submit">{% translate "Approve" %}</button>
+                            </form>
+                            <form method="post" action="{% url 'staff_registration_decision' profile.user_id 'reject' %}">
+                                {% csrf_token %}
+                                <button class="staff-action-button is-danger" type="submit">{% translate "Reject" %}</button>
+                            </form>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr><td colspan="6">{% translate "There are no pending registrations." %}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}

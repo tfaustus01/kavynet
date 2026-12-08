@@ -1,0 +1,923 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Home"
+msgstr "Accueil"
+
+msgid "About Us"
+msgstr "À propos"
+
+msgid "Our Activities"
+msgstr "Nos activités"
+
+msgid "Technology"
+msgstr "Technologie"
+
+msgid "Our Impact"
+msgstr "Notre impact"
+
+msgid "Contact Us"
+msgstr "Contactez-nous"
+
+msgid "Agriculture • Youth Empowerment • Innovation"
+msgstr "Agriculture • Autonomisation des jeunes • Innovation"
+
+msgid "© 2026 Kirehe Agri Value Youth Network Ltd. All rights reserved."
+msgstr "© 2026 Kirehe Agri Value Youth Network Ltd. Tous droits réservés."
+
+msgid "YOUTH • AGRICULTURE • INNOVATION"
+msgstr "JEUNESSE • AGRICULTURE • INNOVATION"
+
+msgid "Growing Agriculture."
+msgstr "Développer l'agriculture."
+
+msgid "Empowering Youth."
+msgstr "Donner du pouvoir aux jeunes."
+
+msgid "Transforming Communities."
+msgstr "Transformer les communautés."
+
+msgid "We are a youth-led agribusiness in Kirehe District, developing modern agriculture and livestock farming through innovation, technology and teamwork."
+msgstr "Nous sommes une entreprise agroalimentaire dirigée par des jeunes dans le district de Kirehe. Nous développons l'agriculture moderne et l'élevage grâce à l'innovation, à la technologie et au travail d'équipe."
+
+msgid "Discover Our Company"
+msgstr "Découvrez notre entreprise"
+
+msgid "Explore Activities"
+msgstr "Découvrir nos activités"
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Change language"
+msgstr "Changer de langue"
+
+msgid "KAVYNET IT developer"
+msgstr "Développeur KAVYNET IT"
+
+msgid "DEVELOPER"
+msgstr "DÉVELOPPEUR"
+
+msgid "📍 Rebero, Gatore, Kirehe, Rwanda"
+msgstr "📍 Rebero, Gatore, Kirehe, Rwanda"
+
+msgid "Modern Agriculture"
+msgstr "Agriculture moderne"
+
+msgid "Building a productive and sustainable future"
+msgstr "Construire un avenir productif et durable"
+
+msgid "Youth Members"
+msgstr "Jeunes membres"
+
+msgid "Company Land"
+msgstr "Terres de l'entreprise"
+
+msgid "Members' Farming Land"
+msgstr "Terres agricoles des membres"
+
+msgid "Initial Poultry Project"
+msgstr "Projet avicole initial"
+
+msgid "Agriculture for development"
+msgstr "L'agriculture au service du développement"
+
+msgid "WHO WE ARE"
+msgstr "QUI NOUS SOMMES"
+
+msgid "Building a Better Future Through Modern Agriculture"
+msgstr "Construire un avenir meilleur grâce à l'agriculture moderne"
+
+msgid "KIREHE AGRI VALUE YOUTH NETWORK Ltd is a youth-led agribusiness company based in Kirehe District, Rwanda. It brings young people together to develop professional agriculture, modern livestock farming and agricultural technology."
+msgstr "KIREHE AGRI VALUE YOUTH NETWORK Ltd est une entreprise agroalimentaire dirigée par des jeunes et basée dans le district de Kirehe, au Rwanda. Elle rassemble les jeunes pour développer l'agriculture professionnelle, l'élevage moderne et les technologies agricoles."
+
+msgid "Our work focuses on producing quality food, creating employment opportunities, increasing agricultural productivity and adding value to agricultural products."
+msgstr "Notre travail vise à produire des aliments de qualité, créer des emplois, accroître la productivité agricole et valoriser les produits agricoles."
+
+msgid "Get in Touch"
+msgstr "Contactez-nous"
+
+msgid "WHAT WE DO"
+msgstr "NOS ACTIVITÉS"
+
+msgid "Our Main Activities"
+msgstr "Nos principales activités"
+
+msgid "We combine agricultural production, livestock and innovation."
+msgstr "Nous combinons production agricole, élevage et innovation."
+
+msgid "Crop Production"
+msgstr "Production végétale"
+
+msgid "Growing maize, vegetables, beans, legumes, fruits, avocados, chillies and other agricultural products."
+msgstr "Nous cultivons du maïs, des légumes, des haricots, des légumineuses, des fruits, des avocats, des piments et d'autres produits agricoles."
+
+msgid "Poultry Farming"
+msgstr "Élevage de volailles"
+
+msgid "Modern poultry production involving egg-laying chickens and broilers for quality food production."
+msgstr "Production avicole moderne avec des poules pondeuses et des poulets de chair pour produire des aliments de qualité."
+
+msgid "Smart Irrigation"
+msgstr "Irrigation intelligente"
+
+msgid "Using modern irrigation systems and soil sensors to improve water management and crop productivity."
+msgstr "Utiliser des systèmes d'irrigation modernes et des capteurs de sol pour améliorer la gestion de l'eau et la productivité des cultures."
+
+msgid "Agricultural Drones"
+msgstr "Drones agricoles"
+
+msgid "Exploring drone technology to support modern agricultural operations and farm management."
+msgstr "Explorer la technologie des drones pour soutenir les opérations agricoles modernes et la gestion des exploitations."
+
+msgid "Value Addition"
+msgstr "Valorisation des produits"
+
+msgid "Improving the value of agricultural products through processing, packaging and better market access."
+msgstr "Accroître la valeur des produits agricoles grâce à la transformation, à l'emballage et à un meilleur accès aux marchés."
+
+msgid "Youth Training"
+msgstr "Formation des jeunes"
+
+msgid "Sharing modern farming knowledge and training young people and neighbouring farmers."
+msgstr "Partager les connaissances agricoles modernes et former les jeunes et les agriculteurs voisins."
+
+msgid "AGRICULTURE MEETS TECHNOLOGY"
+msgstr "L'AGRICULTURE RENCONTRE LA TECHNOLOGIE"
+
+msgid "Innovating Agriculture Through Technology"
+msgstr "Innover dans l'agriculture grâce à la technologie"
+
+msgid "We aim to integrate smart irrigation, agricultural drones and modern farming methods to improve productivity, manage resources and support sustainable agriculture."
+msgstr "Nous voulons intégrer l'irrigation intelligente, les drones agricoles et les méthodes modernes afin d'améliorer la productivité, de gérer les ressources et de soutenir une agriculture durable."
+
+msgid "Work With Us"
+msgstr "Collaborez avec nous"
+
+msgid "OUR VISION"
+msgstr "NOTRE VISION"
+
+msgid "Creating Opportunities for the Community"
+msgstr "Créer des opportunités pour la communauté"
+
+msgid "Employment"
+msgstr "Emploi"
+
+msgid "Creating meaningful employment opportunities for young people and local communities."
+msgstr "Créer des emplois valorisants pour les jeunes et les communautés locales."
+
+msgid "Food Production"
+msgstr "Production alimentaire"
+
+msgid "Increasing the availability of quality and affordable agricultural products."
+msgstr "Accroître la disponibilité de produits agricoles de qualité et abordables."
+
+msgid "Innovation"
+msgstr "Innovation"
+
+msgid "Introducing modern agricultural technologies and sustainable farming practices."
+msgstr "Introduire des technologies agricoles modernes et des pratiques agricoles durables."
+
+msgid "Community Development"
+msgstr "Développement communautaire"
+
+msgid "Working together to improve livelihoods and strengthen the agricultural economy."
+msgstr "Travailler ensemble pour améliorer les conditions de vie et renforcer l'économie agricole."
+
+msgid "CONTACT US"
+msgstr "CONTACTEZ-NOUS"
+
+msgid "Let's Grow Together"
+msgstr "Cultivons l'avenir ensemble"
+
+msgid "Partner with us to build a productive and sustainable agricultural future."
+msgstr "Associez-vous à nous pour bâtir un avenir agricole productif et durable."
+
+msgid "Location:"
+msgstr "Adresse :"
+
+msgid "Phone:"
+msgstr "Téléphone :"
+
+msgid "Call Our Company"
+msgstr "Appelez notre entreprise"
+
+msgid "Company Overview"
+msgstr "Présentation de l’entreprise"
+
+msgid "Our Story"
+msgstr "Notre histoire"
+
+msgid "Vision & Mission"
+msgstr "Vision et mission"
+
+msgid "Our Values"
+msgstr "Nos valeurs"
+
+msgid "Our Team"
+msgstr "Notre équipe"
+
+msgid "Offices"
+msgstr "Nos bureaux"
+
+msgid "Policies and Guidelines"
+msgstr "Politiques et directives"
+
+msgid "Kirehe Agri Value Youth Network Ltd logo"
+msgstr "Logo de Kirehe Agri Value Youth Network Ltd"
+
+msgid "Homepage animation"
+msgstr "Animation de la page d’accueil"
+
+msgid "Animated maize field beside a lake, with an agricultural drone collecting water and irrigating crops"
+msgstr "Champ de maïs animé au bord d’un lac, avec un drone agricole qui puise de l’eau et irrigue les cultures"
+
+msgid "COMPANY OVERVIEW"
+msgstr "PRÉSENTATION DE L’ENTREPRISE"
+
+msgid "Back to Company Overview"
+msgstr "Retour à la présentation de l’entreprise"
+
+msgid "OUR STORY"
+msgstr "NOTRE HISTOIRE"
+
+msgid "Building opportunity through agriculture"
+msgstr "Créer des opportunités grâce à l’agriculture"
+
+msgid "Our story is the work we are building in Kirehe: a youth-led network bringing people together around crop production, poultry farming and agricultural technology. Our 2027–2029 business plan focuses on productive farming, youth employment, value addition and stronger links to local markets."
+msgstr "Notre histoire s’écrit à Kirehe : un réseau dirigé par des jeunes qui rassemble les personnes autour des cultures, de l’aviculture et des technologies agricoles. Notre plan d’affaires 2027–2029 met l’accent sur une agriculture productive, l’emploi des jeunes, la valorisation des produits et des liens renforcés avec les marchés locaux."
+
+msgid "OUR PURPOSE"
+msgstr "NOTRE RAISON D’ÊTRE"
+
+msgid "Vision and Mission"
+msgstr "Vision et mission"
+
+msgid "Our Vision"
+msgstr "Notre vision"
+
+msgid "A productive and sustainable agricultural economy where young people can build livelihoods and communities can access quality food."
+msgstr "Une économie agricole productive et durable où les jeunes peuvent construire leurs moyens de subsistance et les communautés accéder à une alimentation de qualité."
+
+msgid "Our Mission"
+msgstr "Notre mission"
+
+msgid "We organize young people to grow crops and poultry, use modern irrigation and agricultural drone technology, add value to products and serve local markets."
+msgstr "Nous organisons les jeunes pour cultiver et élever des volailles, utiliser l’irrigation moderne et les drones agricoles, valoriser les produits et approvisionner les marchés locaux."
+
+msgid "WHAT GUIDES US"
+msgstr "NOS PRINCIPES DIRECTEURS"
+
+msgid "These principles guide how we work with young people, grow food and adopt agricultural technology."
+msgstr "Ces principes guident notre collaboration avec les jeunes, la production alimentaire et l’adoption des technologies agricoles."
+
+msgid "Youth Empowerment"
+msgstr "Autonomisation des jeunes"
+
+msgid "Create meaningful opportunities for young people through productive agriculture."
+msgstr "Créer de véritables opportunités pour les jeunes grâce à une agriculture productive."
+
+msgid "Teamwork"
+msgstr "Travail d’équipe"
+
+msgid "Work together and share knowledge to reach common goals."
+msgstr "Travailler ensemble et partager les connaissances pour atteindre des objectifs communs."
+
+msgid "Sustainability"
+msgstr "Durabilité"
+
+msgid "Use land and water responsibly while building long-term productivity."
+msgstr "Utiliser les terres et l’eau de manière responsable tout en développant une productivité durable."
+
+msgid "OUR PEOPLE"
+msgstr "NOTRE ÉQUIPE"
+
+msgid "A youth-led team growing together"
+msgstr "Une équipe de jeunes qui grandit ensemble"
+
+msgid "Our network brings together 100 youth members working toward shared goals in crop production, poultry farming and agricultural technology."
+msgstr "Notre réseau rassemble 100 jeunes qui poursuivent des objectifs communs dans les cultures, l’aviculture et les technologies agricoles."
+
+msgid "WHERE WE WORK"
+msgstr "NOTRE IMPLANTATION"
+
+msgid "Our Offices and Operations"
+msgstr "Nos bureaux et nos activités"
+
+msgid "Rebero, Muganza, Gatore, Kirehe District, Eastern Province, Rwanda"
+msgstr "Rebero, Muganza, Gatore, district de Kirehe, province de l’Est, Rwanda"
+
+msgid "HOW WE WORK"
+msgstr "NOTRE FAÇON DE TRAVAILLER"
+
+msgid "Our operating guidelines emphasize responsible use of land and water, safe food production and handling, appropriate use of agricultural technology, and respectful participation by young people and the wider community."
+msgstr "Nos directives opérationnelles privilégient une utilisation responsable des terres et de l’eau, une production et une manipulation sûres des aliments, un usage adapté des technologies agricoles et la participation respectueuse des jeunes et de la communauté."
+
+msgid "Our 2027–2029 business plan focuses on four connected areas of agricultural production and technology."
+msgstr "Notre plan d’affaires 2027–2029 porte sur quatre domaines complémentaires de production agricole et de technologie."
+
+msgid "Producing vegetables, maize, beans and other legumes, chili, fruits, and seedlings for local markets."
+msgstr "Produire des légumes, du maïs, des haricots et autres légumineuses, du piment, des fruits et des plants pour les marchés locaux."
+
+msgid "Developing egg and broiler production, starting with 1,000 birds and planning to grow toward 3,000."
+msgstr "Développer la production d’œufs et de poulets de chair, en commençant par 1 000 volailles et avec l’objectif d’atteindre 3 000."
+
+msgid "Applying irrigation systems and soil sensors to manage water efficiently and support reliable crop production."
+msgstr "Utiliser des systèmes d’irrigation et des capteurs de sol pour gérer l’eau efficacement et assurer une production agricole régulière."
+
+msgid "Using agricultural drone technology and services to support farm operations and modern production."
+msgstr "Utiliser les technologies et services de drones agricoles pour soutenir les activités des exploitations et la production moderne."
+
+msgid "Serving local food markets"
+msgstr "Approvisionner les marchés alimentaires locaux"
+
+msgid "Our planned customers include households, schools, hospitals, shops, hotels and restaurants, and food-processing businesses."
+msgstr "Nos clients potentiels comprennent les ménages, les écoles, les hôpitaux, les commerces, les hôtels et restaurants, ainsi que les entreprises de transformation alimentaire."
+
+msgid "Announcements"
+msgstr "Annonces"
+
+msgid "NEWS AND UPDATES"
+msgstr "ACTUALITÉS ET INFORMATIONS"
+
+msgid "Updates from the Board for our members and community."
+msgstr "Les informations du conseil destinées à nos membres et à notre communauté."
+
+msgid "Published on"
+msgstr "Publié le"
+
+msgid "There are no announcements at this time."
+msgstr "Il n’y a pas d’annonce pour le moment."
+
+msgid "Our Technology"
+msgstr "Notre technologie"
+
+msgid "News & Announcements"
+msgstr "Actualités et annonces"
+
+msgid "Meet Our Staff"
+msgstr "Rencontrez notre équipe"
+
+msgid "OUR STAFF"
+msgstr "NOTRE ÉQUIPE"
+
+msgid "Get to know the people working with our network."
+msgstr "Découvrez les personnes qui font vivre notre réseau."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Staff profiles will be added soon."
+msgstr "Les profils de notre équipe seront bientôt disponibles."
+
+msgid "Harvested maize cobs"
+msgstr "Épis de maïs fraîchement récoltés"
+
+msgid "Email will be added soon."
+msgstr "L’adresse e-mail sera ajoutée prochainement."
+
+msgid "Staff photo will be added soon."
+msgstr "La photo sera ajoutée prochainement."
+
+msgid "WhatsApp details will be added soon."
+msgstr "Les coordonnées WhatsApp seront ajoutées prochainement."
+
+msgid "Edit staff details"
+msgstr "Modifier les informations du membre"
+
+msgid "Main navigation"
+msgstr "Navigation principale"
+
+msgid "Admin Panel"
+msgstr "Panneau d’administration"
+
+msgid "Admin Login"
+msgstr "Connexion administrateur"
+
+msgid "My Member Card"
+msgstr "Ma carte de membre"
+
+msgid "User Login"
+msgstr "Connexion membre"
+
+msgid "Register"
+msgstr "S’inscrire"
+
+msgid "Log out"
+msgstr "Se déconnecter"
+
+msgid "Website content, staff, and member registrations"
+msgstr "Contenu du site, équipe et inscriptions des membres"
+
+msgid "Website home"
+msgstr "Accueil du site"
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "All members"
+msgstr "Tous les membres"
+
+msgid "Admin navigation"
+msgstr "Navigation d’administration"
+
+msgid "Staff"
+msgstr "Équipe"
+
+msgid "Member registration totals"
+msgstr "Totaux des inscriptions des membres"
+
+msgid "Total registered members"
+msgstr "Nombre total de membres inscrits"
+
+msgid "Pending registrations"
+msgstr "Inscriptions en attente"
+
+msgid "Total staff members"
+msgstr "Nombre total de membres du personnel"
+
+msgid "CONTENT MANAGEMENT"
+msgstr "GESTION DU CONTENU"
+
+msgid "Announcements and staff"
+msgstr "Annonces et équipe"
+
+msgid "Admin profile menu"
+msgstr "Menu du profil administrateur"
+
+msgid "Admin profile"
+msgstr "Profil administrateur"
+
+msgid "admin profile"
+msgstr "profil d’administrateur"
+
+msgid "admin profiles"
+msgstr "profils d’administrateur"
+
+msgid "profile photo"
+msgstr "photo de profil"
+
+msgid "Profile photo"
+msgstr "Photo de profil"
+
+msgid "Profile photo updated."
+msgstr "Photo de profil mise à jour."
+
+msgid "Upload a profile photo for your administrator account."
+msgstr "Téléversez une photo de profil pour votre compte administrateur."
+
+msgid "Current profile photo"
+msgstr "Photo de profil actuelle"
+
+msgid "Choose a JPG, PNG, or other supported image file."
+msgstr "Choisissez une image JPG, PNG ou tout autre format pris en charge."
+
+msgid "Save profile photo"
+msgstr "Enregistrer la photo de profil"
+
+msgid "Back to dashboard"
+msgstr "Retour au tableau de bord"
+
+msgid "MEMBER MANAGEMENT"
+msgstr "GESTION DES MEMBRES"
+
+msgid "Registered members"
+msgstr "Membres inscrits"
+
+msgid "Review registrations, approve members, and manage member details."
+msgstr "Consultez les inscriptions, approuvez les membres et gérez leurs informations."
+
+msgid "View all members"
+msgstr "Voir tous les membres"
+
+msgid "Review pending registrations"
+msgstr "Examiner les inscriptions en attente"
+
+msgid "To review: open pending registrations, select the members, choose Approve selected pending registrations or Reject selected pending registrations, then click Go."
+msgstr "Pour traiter les demandes : ouvrez les inscriptions en attente, sélectionnez les membres, choisissez l’action d’approbation ou de refus, puis cliquez sur Exécuter."
+
+msgid "WEBSITE CONTENT"
+msgstr "CONTENU DU SITE"
+
+msgid "Manage the website"
+msgstr "Gérer le site web"
+
+msgid "Create announcements and add, edit, or remove staff profiles."
+msgstr "Créez des annonces et ajoutez, modifiez ou supprimez des profils de l’équipe."
+
+msgid "Manage announcements"
+msgstr "Gérer les annonces"
+
+msgid "Manage staff"
+msgstr "Gérer l’équipe"
+
+msgid "Published announcements and active staff profiles appear on the public website."
+msgstr "Les annonces publiées et les profils actifs de l’équipe apparaissent sur le site public."
+
+msgid "JOIN OUR NETWORK"
+msgstr "REJOIGNEZ NOTRE RÉSEAU"
+
+msgid "Create an account"
+msgstr "Créer un compte"
+
+msgid "Your account will be available after an administrator approves your registration."
+msgstr "Votre compte sera disponible après l’approbation de votre inscription par un administrateur."
+
+msgid "Your unique 10-digit member number will be assigned after approval."
+msgstr "Votre numéro de membre unique à 10 chiffres sera attribué après approbation."
+
+msgid "Pending"
+msgstr "En attente"
+
+msgid "MEMBER CARD"
+msgstr "CARTE DE MEMBRE"
+
+msgid "National ID"
+msgstr "Carte nationale d’identité"
+
+msgid "Member ID"
+msgstr "ID de membre"
+
+msgid "Enter a 16-digit member ID."
+msgstr "Saisissez un identifiant de membre à 16 chiffres."
+
+msgid "A member with this Member ID already exists."
+msgstr "Un membre avec cet identifiant existe déjà."
+
+msgid "Verified"
+msgstr "Vérifié"
+
+msgid "Invalid"
+msgstr "Invalide"
+
+msgid "Checks the 16-digit format only."
+msgstr "Vérifie uniquement le format à 16 chiffres."
+
+msgid "Phone"
+msgstr "Téléphone"
+
+msgid "Your membership is waiting for administrator approval. This card will update when it is approved."
+msgstr "Votre inscription attend l’approbation d’un administrateur. Cette carte sera mise à jour après son approbation."
+
+msgid "Unable to check your status right now. Please refresh this page to try again."
+msgstr "Impossible de vérifier votre statut pour le moment. Actualisez cette page pour réessayer."
+
+msgid "Approved"
+msgstr "Approuvée"
+
+msgid "Your membership is approved. You can download your member card."
+msgstr "Votre inscription est approuvée. Vous pouvez télécharger votre carte de membre."
+
+msgid "Member number"
+msgstr "Numéro de membre"
+
+msgid "Position"
+msgstr "Fonction"
+
+msgid "An approval notification was sent to"
+msgstr "Une notification d’approbation a été envoyée à"
+
+msgid "Your approval email could not be sent. Please contact the organization."
+msgstr "L’e-mail d’approbation n’a pas pu être envoyé. Veuillez contacter l’organisation."
+
+msgid "Download card image"
+msgstr "Télécharger l’image de la carte"
+
+msgid "Rejected"
+msgstr "Refusée"
+
+msgid "MEMBER REGISTRATION"
+msgstr "INSCRIPTION DE MEMBRE"
+
+msgid "Your registration was not approved. Please contact the organization for more information."
+msgstr "Votre inscription n’a pas été approuvée. Veuillez contacter l’organisation pour plus d’informations."
+
+msgid "Password requirements"
+msgstr "Exigences relatives au mot de passe"
+
+msgid "Must not be too similar to your username or email"
+msgstr "Ne doit pas être trop similaire à votre nom d’utilisateur ou à votre adresse e-mail"
+
+msgid "At least 8 characters"
+msgstr "Au moins 8 caractères"
+
+msgid "Must not be a commonly used password"
+msgstr "Ne doit pas être un mot de passe couramment utilisé"
+
+msgid "Must not be entirely numeric"
+msgstr "Ne doit pas être entièrement numérique"
+
+msgid "Password matched"
+msgstr "Les mots de passe correspondent"
+
+msgid "Password doesn’t match"
+msgstr "Les mots de passe ne correspondent pas"
+
+msgid "Submit registration"
+msgstr "Envoyer l’inscription"
+
+msgid "MEMBER ACCESS"
+msgstr "ACCÈS MEMBRE"
+
+msgid "Sign in with your approved account."
+msgstr "Connectez-vous avec votre compte approuvé."
+
+msgid "Sign in"
+msgstr "Se connecter"
+
+msgid "Country calling code"
+msgstr "Indicatif téléphonique du pays"
+
+msgid "Country"
+msgstr "Pays"
+
+msgid "country"
+msgstr "pays"
+
+msgid "Province"
+msgstr "Province"
+
+msgid "province"
+msgstr "province"
+
+msgid "District"
+msgstr "District"
+
+msgid "district"
+msgstr "district"
+
+msgid "Sector"
+msgstr "Secteur"
+
+msgid "sector"
+msgstr "secteur"
+
+msgid "Cell"
+msgstr "Cellule"
+
+msgid "cell"
+msgstr "cellule"
+
+msgid "Village"
+msgstr "Village"
+
+msgid "village"
+msgstr "village"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Select a country"
+msgstr "Sélectionnez un pays"
+
+msgid "Select a province"
+msgstr "Sélectionnez une province"
+
+msgid "Select a district"
+msgstr "Sélectionnez un district"
+
+msgid "Select a sector"
+msgstr "Sélectionnez un secteur"
+
+msgid "Select a cell"
+msgstr "Sélectionnez une cellule"
+
+msgid "Select a village"
+msgstr "Sélectionnez un village"
+
+msgid "Address choices could not be loaded. Refresh the page and try again."
+msgstr "Impossible de charger les choix d’adresse. Actualisez la page et réessayez."
+
+msgid "e.g. 0788 123 456"
+msgstr "ex. 0788 123 456"
+
+msgid "Enter the number without the country code."
+msgstr "Saisissez le numéro sans l’indicatif du pays."
+
+msgid "An account with this email already exists."
+msgstr "Un compte associé à cette adresse e-mail existe déjà."
+
+msgid "An account with this ID number already exists."
+msgstr "Un compte associé à ce numéro d’identité existe déjà."
+
+msgid "Enter a valid phone number for the selected country."
+msgstr "Saisissez un numéro de téléphone valide pour le pays sélectionné."
+
+msgid "The two password fields did not match."
+msgstr "Les deux mots de passe ne correspondent pas."
+
+msgid "First name"
+msgstr "Prénom"
+
+msgid "Last name"
+msgstr "Nom"
+
+msgid "Photo"
+msgstr "Photo"
+
+msgid "Approve selected pending registrations"
+msgstr "Approuver les inscriptions en attente sélectionnées"
+
+msgid "Reject selected pending registrations"
+msgstr "Refuser les inscriptions en attente sélectionnées"
+
+msgid "%(count)s registration(s) approved."
+msgstr "%(count)s inscription(s) approuvée(s)."
+
+msgid "Approval email could not be sent to: %(emails)s"
+msgstr "L’e-mail d’approbation n’a pas pu être envoyé à : %(emails)s"
+
+msgid "Member %(number)s has no email address."
+msgstr "Le membre %(number)s n’a pas d’adresse e-mail."
+
+msgid "Your KAVY membership is approved"
+msgstr "Votre adhésion à KAVY est approuvée"
+
+msgid ""
+"Hello %(name)s,\n"
+"\n"
+"Your KAVY membership registration has been approved.\n"
+"Your member number is %(number)s.\n"
+"\n"
+"You can now sign in and download your member card."
+msgstr ""
+"Bonjour %(name)s,\n"
+"\n"
+"Votre inscription comme membre de KAVY a été approuvée.\n"
+"Votre numéro de membre est %(number)s.\n"
+"\n"
+"Vous pouvez maintenant vous connecter et télécharger votre carte de membre."
+
+msgid "Enter a 10-digit member number starting with 2026."
+msgstr "Saisissez un numéro de membre à 10 chiffres commençant par 2026."
+
+msgid "%(count)s registration(s) rejected."
+msgstr "%(count)s inscription(s) refusée(s)."
+
+msgid "registration status"
+msgstr "statut de l’inscription"
+
+msgid "Pending approval"
+msgstr "En attente d’approbation"
+
+msgid "Member"
+msgstr "Membre"
+
+msgid "No photo"
+msgstr "Aucune photo"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Admin / system account"
+msgstr "Compte administrateur / système"
+
+msgid "KAVY Admin"
+msgstr "Administration KAVY"
+
+msgid "KAVY Administration"
+msgstr "Administration KAVY"
+
+msgid "Manage website content and registrations"
+msgstr "Gérer le contenu du site et les inscriptions"
+
+msgid "Publish selected announcements"
+msgstr "Publier les annonces sélectionnées"
+
+msgid "Unpublish selected announcements"
+msgstr "Dépublier les annonces sélectionnées"
+
+msgid "Apply useful agricultural technology and improve how we produce."
+msgstr "Appliquer des technologies agricoles utiles et améliorer nos méthodes de production."
+
+msgid "Ascension Island"
+msgstr "Île de l’Ascension"
+
+msgid "Tristan da Cunha"
+msgstr "Tristan da Cunha"
+
+msgid "Kosovo"
+msgstr "Kosovo"
+
+msgid "title"
+msgstr "titre"
+
+msgid "message"
+msgstr "message"
+
+msgid "publish date"
+msgstr "date de publication"
+
+msgid "published"
+msgstr "publié"
+
+msgid "Only published announcements are visible to website visitors."
+msgstr "Seules les annonces publiées sont visibles par les visiteurs du site."
+
+msgid "created"
+msgstr "créé"
+
+msgid "updated"
+msgstr "mis à jour"
+
+msgid "announcement"
+msgstr "annonce"
+
+msgid "announcements"
+msgstr "annonces"
+
+msgid "Rwanda National ID number"
+msgstr "Numéro de carte nationale d’identité rwandaise"
+
+msgid "Enter the 16 digits from your Rwanda National ID."
+msgstr "Saisissez les 16 chiffres de votre carte nationale d’identité rwandaise."
+
+msgid "phone number"
+msgstr "numéro de téléphone"
+
+msgid "Enter 8 to 15 digits, optionally prefixed with +."
+msgstr "Saisissez de 8 à 15 chiffres, éventuellement précédés de +."
+
+msgid "photo"
+msgstr "photo"
+
+msgid "registered"
+msgstr "inscrit"
+
+msgid "registered member"
+msgstr "membre inscrit"
+
+msgid "registered members"
+msgstr "membres inscrits"
+
+msgid "name"
+msgstr "nom"
+
+msgid "position"
+msgstr "poste"
+
+msgid "email"
+msgstr "e-mail"
+
+msgid "WhatsApp number"
+msgstr "numéro WhatsApp"
+
+msgid "Enter 8 to 15 digits, including the country code."
+msgstr "Saisissez de 8 à 15 chiffres, indicatif du pays compris."
+
+msgid "Use digits only and include the country code."
+msgstr "Utilisez uniquement des chiffres et incluez l’indicatif du pays."
+
+msgid "display order"
+msgstr "ordre d’affichage"
+
+msgid "show on website"
+msgstr "afficher sur le site"
+
+msgid "staff member"
+msgstr "membre de l’équipe"
+
+msgid "staff members"
+msgstr "membres de l’équipe"
+
+msgid "KAVY Approved Member Card"
+msgstr "Carte de membre approuvée KAVY"
+
+msgid "APPROVED MEMBER"
+msgstr "MEMBRE APPROUVÉ"
+
+msgid "Change password"
+msgstr "Changer de mot de passe"
+
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Password confirmation"
+msgstr "Confirmation du mot de passe"
+
+msgid "Phone number"
+msgstr "Numéro de téléphone"
+
+msgid "Card language"
+msgstr "Langue de la carte"
+
+msgid "Names"
+msgstr "Noms"
+
+msgid "Sex"
+msgstr "Sexe"
+
+msgid "Birth date"
+msgstr "Date de naissance"
+
+msgid "Female"
+msgstr "Femme"
+
+msgid "Male"
+msgstr "Homme"

@@ -1,0 +1,24 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "About Us" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section about" id="company-overview">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="{% translate 'Harvested maize cobs' %}">
+        <div class="about-image-label">{% translate "Agriculture for development" %}</div>
+    </div>
+    <div class="about-content">
+        <span class="section-label">{% translate "COMPANY OVERVIEW" %}</span>
+        <h2>{% translate "Building a Better Future Through Modern Agriculture" %}</h2>
+        <p>
+            {% blocktranslate %}KIREHE AGRI VALUE YOUTH NETWORK Ltd is a youth-led agribusiness company based in Kirehe District, Rwanda. It brings young people together to develop professional agriculture, modern livestock farming and agricultural technology.{% endblocktranslate %}
+        </p>
+        <p>
+            {% blocktranslate %}Our work focuses on producing quality food, creating employment opportunities, increasing agricultural productivity and adding value to agricultural products.{% endblocktranslate %}
+        </p>
+        <a href="{% url 'contact' %}" class="primary-btn">{% translate "Get in Touch" %}</a>
+    </div>
+</section>
+{% endblock %}

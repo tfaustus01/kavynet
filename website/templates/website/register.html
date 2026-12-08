@@ -1,0 +1,168 @@
+{% extends 'website/base.html' %}
+{% load i18n static %}
+
+{% block title %}{% translate "Register" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page">
+    <div class="section-heading">
+        
+        <span class="section-label">{% translate "JOIN OUR NETWORK" %}</span>
+        <h1>{% translate "Create an account" %}</h1>
+        <p>{% translate "Your account will be available after an administrator approves your registration." %}</p>
+        <p>{% translate "Your unique 10-digit member number will be assigned after approval." %}</p>
+    </div>
+    {% if registration_status == 'pending' %}
+        <article class="registration-status-card is-pending" data-registration-status data-status-url="{% url 'registration_status' %}">
+            <span class="registration-status-badge is-pending">{% translate "Pending" %}</span>
+            {% include "website/partials/member_card.html" %}
+            <p class="registration-status-copy">{% translate "Your membership is waiting for administrator approval. This card will update when it is approved." %}</p>
+            <p class="registration-status-error" data-status-error role="status" hidden>{% translate "Unable to check your status right now. Please refresh this page to try again." %}</p>
+        </article>
+        <script src="{% static 'website/js/registration-status.js' %}" defer></script>
+    {% elif registration_status == 'approved' %}
+        <article class="registration-status-card is-approved">
+            <span class="registration-status-badge is-approved">{% translate "Approved" %}</span>
+            {% include "website/partials/member_card.html" %}
+            <p class="registration-status-copy">{% translate "Your membership is approved. You can download your member card." %}</p>
+            {% if member.member_profile.approval_email_sent %}
+                <p class="registration-status-copy">{% translate "An approval notification was sent to" %} {{ member.email }}.</p>
+            {% elif member.member_profile.approval_email_sent == False %}
+                <p class="registration-status-copy">{% translate "Your approval email could not be sent. Please contact the organization." %}</p>
+            {% endif %}
+            <form class="member-card-download-form" action="{% url 'member_card_image' %}" method="get">
+                <label for="member-card-language">{% translate "Card language" %}</label>
+                <select id="member-card-language" name="language">
+                    {% for language_code, language_name in LANGUAGES %}
+                        <option value="{{ language_code }}" {% if language_code == LANGUAGE_CODE %}selected{% endif %}>{{ language_name }}</option>
+                    {% endfor %}
+                </select>
+                <button class="account-submit" type="submit">{% translate "Download card image" %}</button>
+            </form>
+        </article>
+    {% elif registration_status == 'rejected' %}
+        <article class="registration-status-card is-rejected">
+            <span class="registration-status-badge is-rejected">{% translate "Rejected" %}</span>
+            {% include "website/partials/member_card.html" %}
+            <p class="registration-status-copy">{% translate "Your registration was not approved. Please contact the organization for more information." %}</p>
+        </article>
+    {% else %}
+        <form
+            class="account-form"
+            method="post"
+            enctype="multipart/form-data"
+            data-registration-form
+            data-location-data-url="{% static 'website/data/rwanda-geo-data.json' %}"
+        >
+            {% csrf_token %}
+            {{ form.non_field_errors }}
+            <div class="account-field">
+                <label for="{{ form.first_name.id_for_label }}">{{ form.first_name.label }}</label>
+                {{ form.first_name }}
+                {% for error in form.first_name.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.last_name.id_for_label }}">{{ form.last_name.label }}</label>
+                {{ form.last_name }}
+                {% for error in form.last_name.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.sex.id_for_label }}">{{ form.sex.label }}</label>
+                {{ form.sex }}
+                {% for error in form.sex.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.date_of_birth.id_for_label }}">{{ form.date_of_birth.label }}</label>
+                {{ form.date_of_birth }}
+                {% for error in form.date_of_birth.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.company_position.id_for_label }}">{{ form.company_position.label }}</label>
+                {{ form.company_position }}
+                {% for error in form.company_position.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.email.id_for_label }}">{{ form.email.label }}</label>
+                {{ form.email }}
+                {% for error in form.email.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.country.id_for_label }}">{{ form.country.label }}</label>
+                {{ form.country }}
+                {% for error in form.country.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.province.id_for_label }}">{{ form.province.label }}</label>
+                {{ form.province }}
+                {% for error in form.province.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.district.id_for_label }}">{{ form.district.label }}</label>
+                {{ form.district }}
+                {% for error in form.district.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.sector.id_for_label }}">{{ form.sector.label }}</label>
+                {{ form.sector }}
+                {% for error in form.sector.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.cell.id_for_label }}">{{ form.cell.label }}</label>
+                {{ form.cell }}
+                {% for error in form.cell.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.village.id_for_label }}">{{ form.village.label }}</label>
+                {{ form.village }}
+                {% for error in form.village.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <p class="account-field-error" data-location-error role="alert" hidden>{% translate "Address choices could not be loaded. Refresh the page and try again." %}</p>
+            <div class="account-field">
+                <label for="{{ form.phone_country_code.id_for_label }}">{{ form.phone_country_code.label }}</label>
+                {{ form.phone_country_code }}
+                {% for error in form.phone_country_code.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.phone_number.id_for_label }}">{{ form.phone_number.label }}</label>
+                {{ form.phone_number }}
+                {% if form.phone_number.help_text %}<small class="account-field-help">{{ form.phone_number.help_text }}</small>{% endif %}
+                {% for error in form.phone_number.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.photo.id_for_label }}">{{ form.photo.label }}</label>
+                {{ form.photo }}
+                {% for error in form.photo.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.password1.id_for_label }}">{{ form.password1.label }}</label>
+                {{ form.password1 }}
+                <ul class="password-rules" aria-label="{% translate 'Password requirements' %}">
+                    <li data-password-rule="similarity">{% translate "Must not be too similar to your username or email" %}</li>
+                    <li data-password-rule="length">{% translate "At least 8 characters" %}</li>
+                    <li data-password-rule="common">{% translate "Must not be a commonly used password" %}</li>
+                    <li data-password-rule="numeric">{% translate "Must not be entirely numeric" %}</li>
+                </ul>
+                {% for error in form.password1.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <div class="account-field">
+                <label for="{{ form.password2.id_for_label }}">{{ form.password2.label }}</label>
+                {{ form.password2 }}
+                <span
+                    class="password-match-message"
+                    data-password-match
+                    data-match-text="{% translate 'Password matched' %}"
+                    data-mismatch-text="{% translate 'Password doesn’t match' %}"
+                    role="status"
+                    aria-live="polite"
+                    hidden
+                ></span>
+                {% for error in form.password2.errors %}<span class="account-field-error">{{ error }}</span>{% endfor %}
+            </div>
+            <button class="account-submit" type="submit">{% translate "Submit registration" %}</button>
+        </form>
+    {% endif %}
+</section>
+{% if not registration_status %}
+    <script src="{% static 'website/js/registration.js' %}?v=5" defer></script>
+{% endif %}
+{% endblock %}

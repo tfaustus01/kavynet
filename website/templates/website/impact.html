@@ -1,0 +1,31 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Our Impact" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section impact">
+    <div class="section-heading">
+        <span class="section-label">{% translate "OUR VISION" %}</span>
+        <h2>{% translate "Creating Opportunities for the Community" %}</h2>
+    </div>
+    <div class="impact-grid">
+        <div>
+            <h3>{% translate "Employment" %}</h3>
+            <p>{% translate "Creating meaningful employment opportunities for young people and local communities." %}</p>
+        </div>
+        <div>
+            <h3>{% translate "Food Production" %}</h3>
+            <p>{% translate "Increasing the availability of quality and affordable agricultural products." %}</p>
+        </div>
+        <div>
+            <h3>{% translate "Innovation" %}</h3>
+            <p>{% translate "Introducing modern agricultural technologies and sustainable farming practices." %}</p>
+        </div>
+        <div>
+            <h3>{% translate "Community Development" %}</h3>
+            <p>{% translate "Working together to improve livelihoods and strengthen the agricultural economy." %}</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,61 @@
+{% extends 'website/base.html' %}
+{% load i18n %}
+
+{% block title %}{% translate "Staff Dashboard" %} | Kirehe Agri Value Youth Network Ltd{% endblock %}
+
+{% block content %}
+<section class="section account-page staff-portal">
+    <div class="section-heading">
+        <span class="section-label">{% translate "STAFF PORTAL" %}</span>
+        <h1>{% translate "Staff Dashboard" %}</h1>
+        <p>{% translate "Your access is based on the staff roles assigned to your account." %}</p>
+        <p><strong>{% translate "Your roles:" %}</strong> {{ roles|join:", " }}</p>
+        <a class="account-submit staff-portal-link" href="{% url 'home' %}">{% translate "Back to Home" %}</a>
+    </div>
+
+    {% if can_view_performance %}
+        <section class="staff-portal-card">
+            <h2>{% translate "Company Performance" %}</h2>
+            <div class="staff-metrics">
+                <div><span>{% translate "Registered members" %}</span><strong>{{ member_counts.total }}</strong></div>
+                <div><span>{% translate "Approved members" %}</span><strong>{{ member_counts.approved }}</strong></div>
+                <div><span>{% translate "Pending registrations" %}</span><strong>{{ member_counts.pending }}</strong></div>
+                <div><span>{% translate "Income (RWF)" %}</span><strong>{{ financial_summary.income|floatformat:0 }}</strong></div>
+                <div><span>{% translate "Expenses (RWF)" %}</span><strong>{{ financial_summary.expenses|floatformat:0 }}</strong></div>
+                <div><span>{% translate "Net (RWF)" %}</span><strong>{{ financial_summary.net|floatformat:0 }}</strong></div>
+            </div>
+            <a class="account-submit staff-portal-link" href="{% url 'staff_pending_registrations' %}">{% translate "Review pending registrations" %}</a>
+            <a class="account-submit staff-portal-link" href="{% url 'admin:website_announcement_changelist' %}">{% translate "Publish announcements" %}</a>
+            <a class="account-submit staff-portal-link" href="{% url 'admin:website_staffmember_changelist' %}">{% translate "Manage staff profiles" %}</a>
+            <a class="account-submit staff-portal-link" href="{% url 'staff_financial_reports' %}">{% translate "Financial summary" %}</a>
+        </section>
+    {% endif %}
+
+    {% if can_view_financials and not can_view_performance %}
+        <section class="staff-portal-card">
+            <h2>{% translate "Financial Reports" %}</h2>
+            <p>{% translate "Review recorded income and expenses." %}</p>
+            <a class="account-submit staff-portal-link" href="{% url 'staff_financial_reports' %}">{% translate "Open financial reports" %}</a>
+        </section>
+    {% endif %}
+
+    {% if can_view_members %}
+        <section class="staff-portal-card">
+            <h2>{% translate "Member Directory" %}</h2>
+            <p>{% translate "View all member registrations and their current status." %}</p>
+            <a class="account-submit staff-portal-link" href="{% url 'staff_member_directory' %}">{% translate "View all members" %}</a>
+            <a class="account-submit staff-portal-link" href="{% url 'staff_financial_reports' %}">{% translate "View recorded financials" %}</a>
+        </section>
+    {% endif %}
+
+    {% if can_view_system %}
+        <section class="staff-portal-card">
+            <h2>{% translate "System and Website" %}</h2>
+            <p>{% translate "Check system health and manage website announcements and staff profiles." %}</p>
+            <a class="account-submit staff-portal-link" href="{% url 'staff_system_health' %}">{% translate "Open system health" %}</a>
+            <a class="account-submit staff-portal-link" href="{% url 'admin:website_announcement_changelist' %}">{% translate "Manage announcements" %}</a>
+            <a class="account-submit staff-portal-link" href="{% url 'admin:website_staffmember_changelist' %}">{% translate "Manage staff profiles" %}</a>
+        </section>
+    {% endif %}
+</section>
+{% endblock %}
